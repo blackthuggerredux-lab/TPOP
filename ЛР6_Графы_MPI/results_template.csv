@@ -1,0 +1,9 @@
+algorithm,processes,n,time_s
+prim,1,200,
+prim,2,200,
+prim,4,200,
+prim,8,200,
+kl,1,200,
+kl,2,200,
+kl,4,200,
+kl,8,200

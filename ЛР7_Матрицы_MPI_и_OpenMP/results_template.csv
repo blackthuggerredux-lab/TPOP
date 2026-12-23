@@ -1,0 +1,9 @@
+mode,workers,time_s
+MPI,1,
+MPI,2,
+MPI,4,
+MPI,8,
+OpenMP,1,
+OpenMP,2,
+OpenMP,4,
+OpenMP,8

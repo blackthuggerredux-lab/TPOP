@@ -1,0 +1,51 @@
+$ ./sort 10000 1
+n=10000 threads=1 time=0.000793 sorted=YES permutation=YES
+
+$ ./sort 10000 2
+n=10000 threads=2 time=0.001282 sorted=YES permutation=YES
+
+$ ./sort 10000 4
+n=10000 threads=4 time=0.000669 sorted=YES permutation=YES
+
+$ ./sort 10000 8
+n=10000 threads=8 time=0.000580 sorted=YES permutation=YES
+
+$ ./sort 20000 1
+n=20000 threads=1 time=0.002460 sorted=YES permutation=YES
+
+$ ./sort 20000 2
+n=20000 threads=2 time=0.001636 sorted=YES permutation=YES
+
+$ ./sort 20000 4
+n=20000 threads=4 time=0.000866 sorted=YES permutation=YES
+
+$ ./sort 20000 8
+n=20000 threads=8 time=0.000681 sorted=YES permutation=YES
+
+$ ./sort 30000 1
+n=30000 threads=1 time=0.002738 sorted=YES permutation=YES
+
+$ ./sort 30000 2
+n=30000 threads=2 time=0.001930 sorted=YES permutation=YES
+
+$ ./sort 30000 4
+n=30000 threads=4 time=0.001072 sorted=YES permutation=YES
+
+$ ./sort 30000 8
+n=30000 threads=8 time=0.000845 sorted=YES permutation=YES
+
+$ ./sort 40000 1
+n=40000 threads=1 time=0.003524 sorted=YES permutation=YES
+
+$ ./sort 40000 2
+n=40000 threads=2 time=0.002605 sorted=YES permutation=YES
+
+$ ./sort 40000 4
+n=40000 threads=4 time=0.001452 sorted=YES permutation=YES
+
+$ ./sort 40000 8
+n=40000 threads=8 time=0.001063 sorted=YES permutation=YES
+
+$ /Library/Frameworks/Python.framework/Versions/3.14/bin/python3 plot.py results.csv graph.png
+График сохранён: graph.png
+

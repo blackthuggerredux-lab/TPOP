@@ -1,0 +1,17 @@
+algorithm,threads,time_s
+row,1,
+row,2,
+row,4,
+row,16,
+blocked,1,
+blocked,2,
+blocked,4,
+blocked,16,
+cache_a,1,
+cache_a,2,
+cache_a,4,
+cache_a,16,
+cache_b,1,
+cache_b,2,
+cache_b,4,
+cache_b,16
