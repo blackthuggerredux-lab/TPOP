@@ -1,0 +1,648 @@
+MPI laboratory 6 experiment
+Sizes: [40, 80, 120, 160]
+Processes: [1, 2, 4, 8]
+Repeats: 5
+
+
+Prim N=40 P=1 repeat=1
+Prim MPI n=40 processes=1 mst_cost=154 reference=154 edges=39 time=0.000015 valid=YES
+
+
+Prim N=40 P=1 repeat=2
+Prim MPI n=40 processes=1 mst_cost=154 reference=154 edges=39 time=0.000016 valid=YES
+
+
+Prim N=40 P=1 repeat=3
+Prim MPI n=40 processes=1 mst_cost=154 reference=154 edges=39 time=0.000014 valid=YES
+
+
+Prim N=40 P=1 repeat=4
+Prim MPI n=40 processes=1 mst_cost=154 reference=154 edges=39 time=0.000015 valid=YES
+
+
+Prim N=40 P=1 repeat=5
+Prim MPI n=40 processes=1 mst_cost=154 reference=154 edges=39 time=0.000015 valid=YES
+
+
+Prim N=40 P=2 repeat=1
+Prim MPI n=40 processes=2 mst_cost=154 reference=154 edges=39 time=0.000410 valid=YES
+
+
+Prim N=40 P=2 repeat=2
+Prim MPI n=40 processes=2 mst_cost=154 reference=154 edges=39 time=0.001054 valid=YES
+
+
+Prim N=40 P=2 repeat=3
+Prim MPI n=40 processes=2 mst_cost=154 reference=154 edges=39 time=0.001053 valid=YES
+
+
+Prim N=40 P=2 repeat=4
+Prim MPI n=40 processes=2 mst_cost=154 reference=154 edges=39 time=0.000532 valid=YES
+
+
+Prim N=40 P=2 repeat=5
+Prim MPI n=40 processes=2 mst_cost=154 reference=154 edges=39 time=0.000984 valid=YES
+
+
+Prim N=40 P=4 repeat=1
+Prim MPI n=40 processes=4 mst_cost=154 reference=154 edges=39 time=0.001131 valid=YES
+
+
+Prim N=40 P=4 repeat=2
+Prim MPI n=40 processes=4 mst_cost=154 reference=154 edges=39 time=0.001525 valid=YES
+
+
+Prim N=40 P=4 repeat=3
+Prim MPI n=40 processes=4 mst_cost=154 reference=154 edges=39 time=0.001509 valid=YES
+
+
+Prim N=40 P=4 repeat=4
+Prim MPI n=40 processes=4 mst_cost=154 reference=154 edges=39 time=0.001471 valid=YES
+
+
+Prim N=40 P=4 repeat=5
+Prim MPI n=40 processes=4 mst_cost=154 reference=154 edges=39 time=0.001475 valid=YES
+
+
+Prim N=40 P=8 repeat=1
+Prim MPI n=40 processes=8 mst_cost=154 reference=154 edges=39 time=0.001204 valid=YES
+
+
+Prim N=40 P=8 repeat=2
+Prim MPI n=40 processes=8 mst_cost=154 reference=154 edges=39 time=0.001241 valid=YES
+
+
+Prim N=40 P=8 repeat=3
+Prim MPI n=40 processes=8 mst_cost=154 reference=154 edges=39 time=0.001302 valid=YES
+
+
+Prim N=40 P=8 repeat=4
+Prim MPI n=40 processes=8 mst_cost=154 reference=154 edges=39 time=0.001197 valid=YES
+
+
+Prim N=40 P=8 repeat=5
+Prim MPI n=40 processes=8 mst_cost=154 reference=154 edges=39 time=0.001305 valid=YES
+
+
+Prim N=80 P=1 repeat=1
+Prim MPI n=80 processes=1 mst_cost=194 reference=194 edges=79 time=0.000038 valid=YES
+
+
+Prim N=80 P=1 repeat=2
+Prim MPI n=80 processes=1 mst_cost=194 reference=194 edges=79 time=0.000038 valid=YES
+
+
+Prim N=80 P=1 repeat=3
+Prim MPI n=80 processes=1 mst_cost=194 reference=194 edges=79 time=0.000038 valid=YES
+
+
+Prim N=80 P=1 repeat=4
+Prim MPI n=80 processes=1 mst_cost=194 reference=194 edges=79 time=0.000067 valid=YES
+
+
+Prim N=80 P=1 repeat=5
+Prim MPI n=80 processes=1 mst_cost=194 reference=194 edges=79 time=0.000039 valid=YES
+
+
+Prim N=80 P=2 repeat=1
+Prim MPI n=80 processes=2 mst_cost=194 reference=194 edges=79 time=0.001031 valid=YES
+
+
+Prim N=80 P=2 repeat=2
+Prim MPI n=80 processes=2 mst_cost=194 reference=194 edges=79 time=0.001112 valid=YES
+
+
+Prim N=80 P=2 repeat=3
+Prim MPI n=80 processes=2 mst_cost=194 reference=194 edges=79 time=0.000992 valid=YES
+
+
+Prim N=80 P=2 repeat=4
+Prim MPI n=80 processes=2 mst_cost=194 reference=194 edges=79 time=0.000971 valid=YES
+
+
+Prim N=80 P=2 repeat=5
+Prim MPI n=80 processes=2 mst_cost=194 reference=194 edges=79 time=0.000407 valid=YES
+
+
+Prim N=80 P=4 repeat=1
+Prim MPI n=80 processes=4 mst_cost=194 reference=194 edges=79 time=0.001522 valid=YES
+
+
+Prim N=80 P=4 repeat=2
+Prim MPI n=80 processes=4 mst_cost=194 reference=194 edges=79 time=0.001503 valid=YES
+
+
+Prim N=80 P=4 repeat=3
+Prim MPI n=80 processes=4 mst_cost=194 reference=194 edges=79 time=0.001567 valid=YES
+
+
+Prim N=80 P=4 repeat=4
+Prim MPI n=80 processes=4 mst_cost=194 reference=194 edges=79 time=0.001522 valid=YES
+
+
+Prim N=80 P=4 repeat=5
+Prim MPI n=80 processes=4 mst_cost=194 reference=194 edges=79 time=0.001473 valid=YES
+
+
+Prim N=80 P=8 repeat=1
+Prim MPI n=80 processes=8 mst_cost=194 reference=194 edges=79 time=0.001321 valid=YES
+
+
+Prim N=80 P=8 repeat=2
+Prim MPI n=80 processes=8 mst_cost=194 reference=194 edges=79 time=0.001308 valid=YES
+
+
+Prim N=80 P=8 repeat=3
+Prim MPI n=80 processes=8 mst_cost=194 reference=194 edges=79 time=0.001325 valid=YES
+
+
+Prim N=80 P=8 repeat=4
+Prim MPI n=80 processes=8 mst_cost=194 reference=194 edges=79 time=0.001299 valid=YES
+
+
+Prim N=80 P=8 repeat=5
+Prim MPI n=80 processes=8 mst_cost=194 reference=194 edges=79 time=0.001414 valid=YES
+
+
+Prim N=120 P=1 repeat=1
+Prim MPI n=120 processes=1 mst_cost=258 reference=258 edges=119 time=0.000070 valid=YES
+
+
+Prim N=120 P=1 repeat=2
+Prim MPI n=120 processes=1 mst_cost=258 reference=258 edges=119 time=0.000070 valid=YES
+
+
+Prim N=120 P=1 repeat=3
+Prim MPI n=120 processes=1 mst_cost=258 reference=258 edges=119 time=0.000072 valid=YES
+
+
+Prim N=120 P=1 repeat=4
+Prim MPI n=120 processes=1 mst_cost=258 reference=258 edges=119 time=0.000069 valid=YES
+
+
+Prim N=120 P=1 repeat=5
+Prim MPI n=120 processes=1 mst_cost=258 reference=258 edges=119 time=0.000070 valid=YES
+
+
+Prim N=120 P=2 repeat=1
+Prim MPI n=120 processes=2 mst_cost=258 reference=258 edges=119 time=0.001064 valid=YES
+
+
+Prim N=120 P=2 repeat=2
+Prim MPI n=120 processes=2 mst_cost=258 reference=258 edges=119 time=0.001029 valid=YES
+
+
+Prim N=120 P=2 repeat=3
+Prim MPI n=120 processes=2 mst_cost=258 reference=258 edges=119 time=0.001107 valid=YES
+
+
+Prim N=120 P=2 repeat=4
+Prim MPI n=120 processes=2 mst_cost=258 reference=258 edges=119 time=0.001051 valid=YES
+
+
+Prim N=120 P=2 repeat=5
+Prim MPI n=120 processes=2 mst_cost=258 reference=258 edges=119 time=0.001005 valid=YES
+
+
+Prim N=120 P=4 repeat=1
+Prim MPI n=120 processes=4 mst_cost=258 reference=258 edges=119 time=0.001637 valid=YES
+
+
+Prim N=120 P=4 repeat=2
+Prim MPI n=120 processes=4 mst_cost=258 reference=258 edges=119 time=0.001226 valid=YES
+
+
+Prim N=120 P=4 repeat=3
+Prim MPI n=120 processes=4 mst_cost=258 reference=258 edges=119 time=0.001242 valid=YES
+
+
+Prim N=120 P=4 repeat=4
+Prim MPI n=120 processes=4 mst_cost=258 reference=258 edges=119 time=0.001204 valid=YES
+
+
+Prim N=120 P=4 repeat=5
+Prim MPI n=120 processes=4 mst_cost=258 reference=258 edges=119 time=0.001515 valid=YES
+
+
+Prim N=120 P=8 repeat=1
+Prim MPI n=120 processes=8 mst_cost=258 reference=258 edges=119 time=0.006190 valid=YES
+
+
+Prim N=120 P=8 repeat=2
+Prim MPI n=120 processes=8 mst_cost=258 reference=258 edges=119 time=0.001351 valid=YES
+
+
+Prim N=120 P=8 repeat=3
+Prim MPI n=120 processes=8 mst_cost=258 reference=258 edges=119 time=0.001387 valid=YES
+
+
+Prim N=120 P=8 repeat=4
+Prim MPI n=120 processes=8 mst_cost=258 reference=258 edges=119 time=0.001393 valid=YES
+
+
+Prim N=120 P=8 repeat=5
+Prim MPI n=120 processes=8 mst_cost=258 reference=258 edges=119 time=0.001417 valid=YES
+
+
+Prim N=160 P=1 repeat=1
+Prim MPI n=160 processes=1 mst_cost=345 reference=345 edges=159 time=0.000109 valid=YES
+
+
+Prim N=160 P=1 repeat=2
+Prim MPI n=160 processes=1 mst_cost=345 reference=345 edges=159 time=0.000108 valid=YES
+
+
+Prim N=160 P=1 repeat=3
+Prim MPI n=160 processes=1 mst_cost=345 reference=345 edges=159 time=0.000109 valid=YES
+
+
+Prim N=160 P=1 repeat=4
+Prim MPI n=160 processes=1 mst_cost=345 reference=345 edges=159 time=0.000108 valid=YES
+
+
+Prim N=160 P=1 repeat=5
+Prim MPI n=160 processes=1 mst_cost=345 reference=345 edges=159 time=0.000109 valid=YES
+
+
+Prim N=160 P=2 repeat=1
+Prim MPI n=160 processes=2 mst_cost=345 reference=345 edges=159 time=0.001101 valid=YES
+
+
+Prim N=160 P=2 repeat=2
+Prim MPI n=160 processes=2 mst_cost=345 reference=345 edges=159 time=0.001119 valid=YES
+
+
+Prim N=160 P=2 repeat=3
+Prim MPI n=160 processes=2 mst_cost=345 reference=345 edges=159 time=0.001130 valid=YES
+
+
+Prim N=160 P=2 repeat=4
+Prim MPI n=160 processes=2 mst_cost=345 reference=345 edges=159 time=0.001150 valid=YES
+
+
+Prim N=160 P=2 repeat=5
+Prim MPI n=160 processes=2 mst_cost=345 reference=345 edges=159 time=0.001125 valid=YES
+
+
+Prim N=160 P=4 repeat=1
+Prim MPI n=160 processes=4 mst_cost=345 reference=345 edges=159 time=0.001659 valid=YES
+
+
+Prim N=160 P=4 repeat=2
+Prim MPI n=160 processes=4 mst_cost=345 reference=345 edges=159 time=0.001576 valid=YES
+
+
+Prim N=160 P=4 repeat=3
+Prim MPI n=160 processes=4 mst_cost=345 reference=345 edges=159 time=0.001564 valid=YES
+
+
+Prim N=160 P=4 repeat=4
+Prim MPI n=160 processes=4 mst_cost=345 reference=345 edges=159 time=0.001607 valid=YES
+
+
+Prim N=160 P=4 repeat=5
+Prim MPI n=160 processes=4 mst_cost=345 reference=345 edges=159 time=0.001661 valid=YES
+
+
+Prim N=160 P=8 repeat=1
+Prim MPI n=160 processes=8 mst_cost=345 reference=345 edges=159 time=0.001518 valid=YES
+
+
+Prim N=160 P=8 repeat=2
+Prim MPI n=160 processes=8 mst_cost=345 reference=345 edges=159 time=0.001461 valid=YES
+
+
+Prim N=160 P=8 repeat=3
+Prim MPI n=160 processes=8 mst_cost=345 reference=345 edges=159 time=0.001532 valid=YES
+
+
+Prim N=160 P=8 repeat=4
+Prim MPI n=160 processes=8 mst_cost=345 reference=345 edges=159 time=0.001474 valid=YES
+
+
+Prim N=160 P=8 repeat=5
+Prim MPI n=160 processes=8 mst_cost=345 reference=345 edges=159 time=0.001473 valid=YES
+
+
+KL N=40 P=1 repeat=1
+KL MPI n=40 processes=1 initial_cut=4280 final_cut=3858 passes=2 A=20 B=20 time=0.000106 valid=YES
+
+
+KL N=40 P=1 repeat=2
+KL MPI n=40 processes=1 initial_cut=4280 final_cut=3858 passes=2 A=20 B=20 time=0.000107 valid=YES
+
+
+KL N=40 P=1 repeat=3
+KL MPI n=40 processes=1 initial_cut=4280 final_cut=3858 passes=2 A=20 B=20 time=0.000105 valid=YES
+
+
+KL N=40 P=1 repeat=4
+KL MPI n=40 processes=1 initial_cut=4280 final_cut=3858 passes=2 A=20 B=20 time=0.000105 valid=YES
+
+
+KL N=40 P=1 repeat=5
+KL MPI n=40 processes=1 initial_cut=4280 final_cut=3858 passes=2 A=20 B=20 time=0.000105 valid=YES
+
+
+KL N=40 P=2 repeat=1
+KL MPI n=40 processes=2 initial_cut=4280 final_cut=3858 passes=2 A=20 B=20 time=0.001126 valid=YES
+
+
+KL N=40 P=2 repeat=2
+KL MPI n=40 processes=2 initial_cut=4280 final_cut=3858 passes=2 A=20 B=20 time=0.001139 valid=YES
+
+
+KL N=40 P=2 repeat=3
+KL MPI n=40 processes=2 initial_cut=4280 final_cut=3858 passes=2 A=20 B=20 time=0.001099 valid=YES
+
+
+KL N=40 P=2 repeat=4
+KL MPI n=40 processes=2 initial_cut=4280 final_cut=3858 passes=2 A=20 B=20 time=0.001136 valid=YES
+
+
+KL N=40 P=2 repeat=5
+KL MPI n=40 processes=2 initial_cut=4280 final_cut=3858 passes=2 A=20 B=20 time=0.001134 valid=YES
+
+
+KL N=40 P=4 repeat=1
+KL MPI n=40 processes=4 initial_cut=4280 final_cut=3858 passes=2 A=20 B=20 time=0.001564 valid=YES
+
+
+KL N=40 P=4 repeat=2
+KL MPI n=40 processes=4 initial_cut=4280 final_cut=3858 passes=2 A=20 B=20 time=0.001668 valid=YES
+
+
+KL N=40 P=4 repeat=3
+KL MPI n=40 processes=4 initial_cut=4280 final_cut=3858 passes=2 A=20 B=20 time=0.001509 valid=YES
+
+
+KL N=40 P=4 repeat=4
+KL MPI n=40 processes=4 initial_cut=4280 final_cut=3858 passes=2 A=20 B=20 time=0.001568 valid=YES
+
+
+KL N=40 P=4 repeat=5
+KL MPI n=40 processes=4 initial_cut=4280 final_cut=3858 passes=2 A=20 B=20 time=0.001661 valid=YES
+
+
+KL N=40 P=8 repeat=1
+KL MPI n=40 processes=8 initial_cut=4280 final_cut=3858 passes=2 A=20 B=20 time=0.001423 valid=YES
+
+
+KL N=40 P=8 repeat=2
+KL MPI n=40 processes=8 initial_cut=4280 final_cut=3858 passes=2 A=20 B=20 time=0.001398 valid=YES
+
+
+KL N=40 P=8 repeat=3
+KL MPI n=40 processes=8 initial_cut=4280 final_cut=3858 passes=2 A=20 B=20 time=0.001374 valid=YES
+
+
+KL N=40 P=8 repeat=4
+KL MPI n=40 processes=8 initial_cut=4280 final_cut=3858 passes=2 A=20 B=20 time=0.001349 valid=YES
+
+
+KL N=40 P=8 repeat=5
+KL MPI n=40 processes=8 initial_cut=4280 final_cut=3858 passes=2 A=20 B=20 time=0.001422 valid=YES
+
+
+KL N=80 P=1 repeat=1
+KL MPI n=80 processes=1 initial_cut=17120 final_cut=15471 passes=3 A=40 B=40 time=0.000739 valid=YES
+
+
+KL N=80 P=1 repeat=2
+KL MPI n=80 processes=1 initial_cut=17120 final_cut=15471 passes=3 A=40 B=40 time=0.000729 valid=YES
+
+
+KL N=80 P=1 repeat=3
+KL MPI n=80 processes=1 initial_cut=17120 final_cut=15471 passes=3 A=40 B=40 time=0.000717 valid=YES
+
+
+KL N=80 P=1 repeat=4
+KL MPI n=80 processes=1 initial_cut=17120 final_cut=15471 passes=3 A=40 B=40 time=0.000717 valid=YES
+
+
+KL N=80 P=1 repeat=5
+KL MPI n=80 processes=1 initial_cut=17120 final_cut=15471 passes=3 A=40 B=40 time=0.000739 valid=YES
+
+
+KL N=80 P=2 repeat=1
+KL MPI n=80 processes=2 initial_cut=17120 final_cut=15471 passes=3 A=40 B=40 time=0.001582 valid=YES
+
+
+KL N=80 P=2 repeat=2
+KL MPI n=80 processes=2 initial_cut=17120 final_cut=15471 passes=3 A=40 B=40 time=0.001492 valid=YES
+
+
+KL N=80 P=2 repeat=3
+KL MPI n=80 processes=2 initial_cut=17120 final_cut=15471 passes=3 A=40 B=40 time=0.001549 valid=YES
+
+
+KL N=80 P=2 repeat=4
+KL MPI n=80 processes=2 initial_cut=17120 final_cut=15471 passes=3 A=40 B=40 time=0.001589 valid=YES
+
+
+KL N=80 P=2 repeat=5
+KL MPI n=80 processes=2 initial_cut=17120 final_cut=15471 passes=3 A=40 B=40 time=0.001571 valid=YES
+
+
+KL N=80 P=4 repeat=1
+KL MPI n=80 processes=4 initial_cut=17120 final_cut=15471 passes=3 A=40 B=40 time=0.001974 valid=YES
+
+
+KL N=80 P=4 repeat=2
+KL MPI n=80 processes=4 initial_cut=17120 final_cut=15471 passes=3 A=40 B=40 time=0.002019 valid=YES
+
+
+KL N=80 P=4 repeat=3
+KL MPI n=80 processes=4 initial_cut=17120 final_cut=15471 passes=3 A=40 B=40 time=0.001973 valid=YES
+
+
+KL N=80 P=4 repeat=4
+KL MPI n=80 processes=4 initial_cut=17120 final_cut=15471 passes=3 A=40 B=40 time=0.002035 valid=YES
+
+
+KL N=80 P=4 repeat=5
+KL MPI n=80 processes=4 initial_cut=17120 final_cut=15471 passes=3 A=40 B=40 time=0.001934 valid=YES
+
+
+KL N=80 P=8 repeat=1
+KL MPI n=80 processes=8 initial_cut=17120 final_cut=15471 passes=3 A=40 B=40 time=0.002063 valid=YES
+
+
+KL N=80 P=8 repeat=2
+KL MPI n=80 processes=8 initial_cut=17120 final_cut=15471 passes=3 A=40 B=40 time=0.002167 valid=YES
+
+
+KL N=80 P=8 repeat=3
+KL MPI n=80 processes=8 initial_cut=17120 final_cut=15471 passes=3 A=40 B=40 time=0.002224 valid=YES
+
+
+KL N=80 P=8 repeat=4
+KL MPI n=80 processes=8 initial_cut=17120 final_cut=15471 passes=3 A=40 B=40 time=0.002200 valid=YES
+
+
+KL N=80 P=8 repeat=5
+KL MPI n=80 processes=8 initial_cut=17120 final_cut=15471 passes=3 A=40 B=40 time=0.002090 valid=YES
+
+
+KL N=120 P=1 repeat=1
+KL MPI n=120 processes=1 initial_cut=38520 final_cut=34529 passes=5 A=60 B=60 time=0.003120 valid=YES
+
+
+KL N=120 P=1 repeat=2
+KL MPI n=120 processes=1 initial_cut=38520 final_cut=34529 passes=5 A=60 B=60 time=0.003113 valid=YES
+
+
+KL N=120 P=1 repeat=3
+KL MPI n=120 processes=1 initial_cut=38520 final_cut=34529 passes=5 A=60 B=60 time=0.003164 valid=YES
+
+
+KL N=120 P=1 repeat=4
+KL MPI n=120 processes=1 initial_cut=38520 final_cut=34529 passes=5 A=60 B=60 time=0.003136 valid=YES
+
+
+KL N=120 P=1 repeat=5
+KL MPI n=120 processes=1 initial_cut=38520 final_cut=34529 passes=5 A=60 B=60 time=0.003131 valid=YES
+
+
+KL N=120 P=2 repeat=1
+KL MPI n=120 processes=2 initial_cut=38520 final_cut=34529 passes=5 A=60 B=60 time=0.003244 valid=YES
+
+
+KL N=120 P=2 repeat=2
+KL MPI n=120 processes=2 initial_cut=38520 final_cut=34529 passes=5 A=60 B=60 time=0.003293 valid=YES
+
+
+KL N=120 P=2 repeat=3
+KL MPI n=120 processes=2 initial_cut=38520 final_cut=34529 passes=5 A=60 B=60 time=0.003260 valid=YES
+
+
+KL N=120 P=2 repeat=4
+KL MPI n=120 processes=2 initial_cut=38520 final_cut=34529 passes=5 A=60 B=60 time=0.003209 valid=YES
+
+
+KL N=120 P=2 repeat=5
+KL MPI n=120 processes=2 initial_cut=38520 final_cut=34529 passes=5 A=60 B=60 time=0.003494 valid=YES
+
+
+KL N=120 P=4 repeat=1
+KL MPI n=120 processes=4 initial_cut=38520 final_cut=34529 passes=5 A=60 B=60 time=0.003784 valid=YES
+
+
+KL N=120 P=4 repeat=2
+KL MPI n=120 processes=4 initial_cut=38520 final_cut=34529 passes=5 A=60 B=60 time=0.003149 valid=YES
+
+
+KL N=120 P=4 repeat=3
+KL MPI n=120 processes=4 initial_cut=38520 final_cut=34529 passes=5 A=60 B=60 time=0.003135 valid=YES
+
+
+KL N=120 P=4 repeat=4
+KL MPI n=120 processes=4 initial_cut=38520 final_cut=34529 passes=5 A=60 B=60 time=0.003763 valid=YES
+
+
+KL N=120 P=4 repeat=5
+KL MPI n=120 processes=4 initial_cut=38520 final_cut=34529 passes=5 A=60 B=60 time=0.002407 valid=YES
+
+
+KL N=120 P=8 repeat=1
+KL MPI n=120 processes=8 initial_cut=38520 final_cut=34529 passes=5 A=60 B=60 time=0.003730 valid=YES
+
+
+KL N=120 P=8 repeat=2
+KL MPI n=120 processes=8 initial_cut=38520 final_cut=34529 passes=5 A=60 B=60 time=0.003763 valid=YES
+
+
+KL N=120 P=8 repeat=3
+KL MPI n=120 processes=8 initial_cut=38520 final_cut=34529 passes=5 A=60 B=60 time=0.003761 valid=YES
+
+
+KL N=120 P=8 repeat=4
+KL MPI n=120 processes=8 initial_cut=38520 final_cut=34529 passes=5 A=60 B=60 time=0.003650 valid=YES
+
+
+KL N=120 P=8 repeat=5
+KL MPI n=120 processes=8 initial_cut=38520 final_cut=34529 passes=5 A=60 B=60 time=0.003586 valid=YES
+
+
+KL N=160 P=1 repeat=1
+KL MPI n=160 processes=1 initial_cut=68480 final_cut=61330 passes=5 A=80 B=80 time=0.006877 valid=YES
+
+
+KL N=160 P=1 repeat=2
+KL MPI n=160 processes=1 initial_cut=68480 final_cut=61330 passes=5 A=80 B=80 time=0.006871 valid=YES
+
+
+KL N=160 P=1 repeat=3
+KL MPI n=160 processes=1 initial_cut=68480 final_cut=61330 passes=5 A=80 B=80 time=0.006826 valid=YES
+
+
+KL N=160 P=1 repeat=4
+KL MPI n=160 processes=1 initial_cut=68480 final_cut=61330 passes=5 A=80 B=80 time=0.006866 valid=YES
+
+
+KL N=160 P=1 repeat=5
+KL MPI n=160 processes=1 initial_cut=68480 final_cut=61330 passes=5 A=80 B=80 time=0.006856 valid=YES
+
+
+KL N=160 P=2 repeat=1
+KL MPI n=160 processes=2 initial_cut=68480 final_cut=61330 passes=5 A=80 B=80 time=0.005727 valid=YES
+
+
+KL N=160 P=2 repeat=2
+KL MPI n=160 processes=2 initial_cut=68480 final_cut=61330 passes=5 A=80 B=80 time=0.006095 valid=YES
+
+
+KL N=160 P=2 repeat=3
+KL MPI n=160 processes=2 initial_cut=68480 final_cut=61330 passes=5 A=80 B=80 time=0.005665 valid=YES
+
+
+KL N=160 P=2 repeat=4
+KL MPI n=160 processes=2 initial_cut=68480 final_cut=61330 passes=5 A=80 B=80 time=0.005691 valid=YES
+
+
+KL N=160 P=2 repeat=5
+KL MPI n=160 processes=2 initial_cut=68480 final_cut=61330 passes=5 A=80 B=80 time=0.005748 valid=YES
+
+
+KL N=160 P=4 repeat=1
+KL MPI n=160 processes=4 initial_cut=68480 final_cut=61330 passes=5 A=80 B=80 time=0.004709 valid=YES
+
+
+KL N=160 P=4 repeat=2
+KL MPI n=160 processes=4 initial_cut=68480 final_cut=61330 passes=5 A=80 B=80 time=0.004755 valid=YES
+
+
+KL N=160 P=4 repeat=3
+KL MPI n=160 processes=4 initial_cut=68480 final_cut=61330 passes=5 A=80 B=80 time=0.004813 valid=YES
+
+
+KL N=160 P=4 repeat=4
+KL MPI n=160 processes=4 initial_cut=68480 final_cut=61330 passes=5 A=80 B=80 time=0.004790 valid=YES
+
+
+KL N=160 P=4 repeat=5
+KL MPI n=160 processes=4 initial_cut=68480 final_cut=61330 passes=5 A=80 B=80 time=0.004665 valid=YES
+
+
+KL N=160 P=8 repeat=1
+KL MPI n=160 processes=8 initial_cut=68480 final_cut=61330 passes=5 A=80 B=80 time=0.005322 valid=YES
+
+
+KL N=160 P=8 repeat=2
+KL MPI n=160 processes=8 initial_cut=68480 final_cut=61330 passes=5 A=80 B=80 time=0.004968 valid=YES
+
+
+KL N=160 P=8 repeat=3
+KL MPI n=160 processes=8 initial_cut=68480 final_cut=61330 passes=5 A=80 B=80 time=0.005097 valid=YES
+
+
+KL N=160 P=8 repeat=4
+KL MPI n=160 processes=8 initial_cut=68480 final_cut=61330 passes=5 A=80 B=80 time=0.005046 valid=YES
+
+
+KL N=160 P=8 repeat=5
+KL MPI n=160 processes=8 initial_cut=68480 final_cut=61330 passes=5 A=80 B=80 time=0.005008 valid=YES
+
+
+Total runs: 160
+Total time: 29.009 sec

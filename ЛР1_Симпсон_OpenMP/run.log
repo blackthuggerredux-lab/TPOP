@@ -1,0 +1,12 @@
+$ ./simpson 5
+Runge n=8 reference=0.028223629919 eps=1e-06
+threads,time_sec,result,abs_error
+2,0.008992800,0.028223455702,1.742e-07
+4,0.003164600,0.028223455702,1.742e-07
+16,0.001633600,0.028223455702,1.742e-07
+32,0.001735000,0.028223455702,1.742e-07
+64,0.001865200,0.028223455702,1.742e-07
+
+$ /Library/Frameworks/Python.framework/Versions/3.14/bin/python3 plot.py results.csv graph.png
+График сохранён: graph.png
+

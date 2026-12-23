@@ -1,0 +1,13 @@
+algorithm,threads,time_s
+rows,1,
+rows,2,
+rows,4,
+rows,16,
+columns,1,
+columns,2,
+columns,4,
+columns,16,
+blocks,1,
+blocks,2,
+blocks,4,
+blocks,16

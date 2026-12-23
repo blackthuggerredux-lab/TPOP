@@ -1,0 +1,880 @@
+Лабораторная работа 7: MPI и OpenMP
+Алгоритмы: ('row-band', 'blocked', 'cache-blocked', 'row-access')
+Размеры матриц: (128, 256, 384)
+Исполнители: (1, 2, 4, 8)
+Повторов: 3
+$ mpirun -np 1 ./mpi_matmul 128 row-band
+RESULT,row-band,1,128,0.000343000,471684.832817336136941,1.065814103640e-14,YES,13008896
+Прогресс: 1/288; MPI; row-band; n=128; workers=1; repeat=1
+$ ./omp_matmul 128 1 row-band
+RESULT,row-band,1,128,0.001144000,471684.832817336136941,0.000000000000e+00,YES,2080768
+Прогресс: 2/288; OpenMP; row-band; n=128; workers=1; repeat=1
+$ mpirun -np 1 ./mpi_matmul 128 row-band
+RESULT,row-band,1,128,0.000343000,471684.832817336136941,1.065814103640e-14,YES,12943360
+Прогресс: 3/288; MPI; row-band; n=128; workers=1; repeat=2
+$ ./omp_matmul 128 1 row-band
+RESULT,row-band,1,128,0.000445000,471684.832817336136941,0.000000000000e+00,YES,2064384
+Прогресс: 4/288; OpenMP; row-band; n=128; workers=1; repeat=2
+$ mpirun -np 1 ./mpi_matmul 128 row-band
+RESULT,row-band,1,128,0.000346000,471684.832817336136941,1.065814103640e-14,YES,12894208
+Прогресс: 5/288; MPI; row-band; n=128; workers=1; repeat=3
+$ ./omp_matmul 128 1 row-band
+RESULT,row-band,1,128,0.000446000,471684.832817336136941,0.000000000000e+00,YES,2064384
+Прогресс: 6/288; OpenMP; row-band; n=128; workers=1; repeat=3
+$ mpirun -np 2 ./mpi_matmul 128 row-band
+RESULT,row-band,2,128,0.000175000,471684.832817337242886,1.065814103640e-14,YES,26624000
+Прогресс: 7/288; MPI; row-band; n=128; workers=2; repeat=1
+$ ./omp_matmul 128 2 row-band
+RESULT,row-band,2,128,0.000269000,471684.832817336136941,0.000000000000e+00,YES,2080768
+Прогресс: 8/288; OpenMP; row-band; n=128; workers=2; repeat=1
+$ mpirun -np 2 ./mpi_matmul 128 row-band
+RESULT,row-band,2,128,0.000173000,471684.832817337242886,1.065814103640e-14,YES,26509312
+Прогресс: 9/288; MPI; row-band; n=128; workers=2; repeat=2
+$ ./omp_matmul 128 2 row-band
+RESULT,row-band,2,128,0.000273000,471684.832817336136941,0.000000000000e+00,YES,2080768
+Прогресс: 10/288; OpenMP; row-band; n=128; workers=2; repeat=2
+$ mpirun -np 2 ./mpi_matmul 128 row-band
+RESULT,row-band,2,128,0.000179000,471684.832817337242886,1.065814103640e-14,YES,26591232
+Прогресс: 11/288; MPI; row-band; n=128; workers=2; repeat=3
+$ ./omp_matmul 128 2 row-band
+RESULT,row-band,2,128,0.000267000,471684.832817336136941,0.000000000000e+00,YES,2080768
+Прогресс: 12/288; OpenMP; row-band; n=128; workers=2; repeat=3
+$ mpirun -np 4 ./mpi_matmul 128 row-band
+RESULT,row-band,4,128,0.000084000,471684.832817337475717,1.065814103640e-14,YES,53592064
+Прогресс: 13/288; MPI; row-band; n=128; workers=4; repeat=1
+$ ./omp_matmul 128 4 row-band
+RESULT,row-band,4,128,0.000174000,471684.832817336136941,0.000000000000e+00,YES,2113536
+Прогресс: 14/288; OpenMP; row-band; n=128; workers=4; repeat=1
+$ mpirun -np 4 ./mpi_matmul 128 row-band
+RESULT,row-band,4,128,0.000085000,471684.832817337475717,1.065814103640e-14,YES,53477376
+Прогресс: 15/288; MPI; row-band; n=128; workers=4; repeat=2
+$ ./omp_matmul 128 4 row-band
+RESULT,row-band,4,128,0.000181000,471684.832817336136941,0.000000000000e+00,YES,2113536
+Прогресс: 16/288; OpenMP; row-band; n=128; workers=4; repeat=2
+$ mpirun -np 4 ./mpi_matmul 128 row-band
+RESULT,row-band,4,128,0.000084000,471684.832817337475717,1.065814103640e-14,YES,53592064
+Прогресс: 17/288; MPI; row-band; n=128; workers=4; repeat=3
+$ ./omp_matmul 128 4 row-band
+RESULT,row-band,4,128,0.000171000,471684.832817336136941,0.000000000000e+00,YES,2113536
+Прогресс: 18/288; OpenMP; row-band; n=128; workers=4; repeat=3
+$ mpirun -np 8 ./mpi_matmul 128 row-band
+RESULT,row-band,8,128,0.000042000,471684.832817337475717,1.065814103640e-14,YES,107577344
+Прогресс: 19/288; MPI; row-band; n=128; workers=8; repeat=1
+$ ./omp_matmul 128 8 row-band
+RESULT,row-band,8,128,0.000201000,471684.832817336136941,0.000000000000e+00,YES,2179072
+Прогресс: 20/288; OpenMP; row-band; n=128; workers=8; repeat=1
+$ mpirun -np 8 ./mpi_matmul 128 row-band
+RESULT,row-band,8,128,0.000044000,471684.832817337475717,1.065814103640e-14,YES,107692032
+Прогресс: 21/288; MPI; row-band; n=128; workers=8; repeat=2
+$ ./omp_matmul 128 8 row-band
+RESULT,row-band,8,128,0.000227000,471684.832817336136941,0.000000000000e+00,YES,2179072
+Прогресс: 22/288; OpenMP; row-band; n=128; workers=8; repeat=2
+$ mpirun -np 8 ./mpi_matmul 128 row-band
+RESULT,row-band,8,128,0.000058000,471684.832817337475717,1.065814103640e-14,YES,107626496
+Прогресс: 23/288; MPI; row-band; n=128; workers=8; repeat=3
+$ ./omp_matmul 128 8 row-band
+RESULT,row-band,8,128,0.000255000,471684.832817336136941,0.000000000000e+00,YES,2179072
+Прогресс: 24/288; OpenMP; row-band; n=128; workers=8; repeat=3
+$ mpirun -np 1 ./mpi_matmul 256 row-band
+RESULT,row-band,1,256,0.003163000,3756133.006191970314831,2.131628207280e-14,YES,14254080
+Прогресс: 25/288; MPI; row-band; n=256; workers=1; repeat=1
+$ ./omp_matmul 256 1 row-band
+RESULT,row-band,1,256,0.003987000,3756133.006191970314831,0.000000000000e+00,YES,3244032
+Прогресс: 26/288; OpenMP; row-band; n=256; workers=1; repeat=1
+$ mpirun -np 1 ./mpi_matmul 256 row-band
+RESULT,row-band,1,256,0.003145000,3756133.006191970314831,2.131628207280e-14,YES,14008320
+Прогресс: 27/288; MPI; row-band; n=256; workers=1; repeat=2
+$ ./omp_matmul 256 1 row-band
+RESULT,row-band,1,256,0.003942000,3756133.006191970314831,0.000000000000e+00,YES,3244032
+Прогресс: 28/288; OpenMP; row-band; n=256; workers=1; repeat=2
+$ mpirun -np 1 ./mpi_matmul 256 row-band
+RESULT,row-band,1,256,0.003128000,3756133.006191970314831,2.131628207280e-14,YES,14155776
+Прогресс: 29/288; MPI; row-band; n=256; workers=1; repeat=3
+$ ./omp_matmul 256 1 row-band
+RESULT,row-band,1,256,0.003910000,3756133.006191970314831,0.000000000000e+00,YES,3244032
+Прогресс: 30/288; OpenMP; row-band; n=256; workers=1; repeat=3
+$ mpirun -np 2 ./mpi_matmul 256 row-band
+RESULT,row-band,2,256,0.001541000,3756133.006191928870976,2.131628207280e-14,YES,28016640
+Прогресс: 31/288; MPI; row-band; n=256; workers=2; repeat=1
+$ ./omp_matmul 256 2 row-band
+RESULT,row-band,2,256,0.001999000,3756133.006191970314831,0.000000000000e+00,YES,3260416
+Прогресс: 32/288; OpenMP; row-band; n=256; workers=2; repeat=1
+$ mpirun -np 2 ./mpi_matmul 256 row-band
+RESULT,row-band,2,256,0.001551000,3756133.006191928870976,2.131628207280e-14,YES,28065792
+Прогресс: 33/288; MPI; row-band; n=256; workers=2; repeat=2
+$ ./omp_matmul 256 2 row-band
+RESULT,row-band,2,256,0.002282000,3756133.006191970314831,0.000000000000e+00,YES,3260416
+Прогресс: 34/288; OpenMP; row-band; n=256; workers=2; repeat=2
+$ mpirun -np 2 ./mpi_matmul 256 row-band
+RESULT,row-band,2,256,0.001557000,3756133.006191928870976,2.131628207280e-14,YES,27918336
+Прогресс: 35/288; MPI; row-band; n=256; workers=2; repeat=3
+$ ./omp_matmul 256 2 row-band
+RESULT,row-band,2,256,0.002339000,3756133.006191970314831,0.000000000000e+00,YES,3260416
+Прогресс: 36/288; OpenMP; row-band; n=256; workers=2; repeat=3
+$ mpirun -np 4 ./mpi_matmul 256 row-band
+RESULT,row-band,4,256,0.000787000,3756133.006191963329911,2.131628207280e-14,YES,56164352
+Прогресс: 37/288; MPI; row-band; n=256; workers=4; repeat=1
+$ ./omp_matmul 256 4 row-band
+RESULT,row-band,4,256,0.001048000,3756133.006191970314831,0.000000000000e+00,YES,3293184
+Прогресс: 38/288; OpenMP; row-band; n=256; workers=4; repeat=1
+$ mpirun -np 4 ./mpi_matmul 256 row-band
+RESULT,row-band,4,256,0.000781000,3756133.006191963329911,2.131628207280e-14,YES,55705600
+Прогресс: 39/288; MPI; row-band; n=256; workers=4; repeat=2
+$ ./omp_matmul 256 4 row-band
+RESULT,row-band,4,256,0.001243000,3756133.006191970314831,0.000000000000e+00,YES,3293184
+Прогресс: 40/288; OpenMP; row-band; n=256; workers=4; repeat=2
+$ mpirun -np 4 ./mpi_matmul 256 row-band
+RESULT,row-band,4,256,0.000781000,3756133.006191963329911,2.131628207280e-14,YES,55885824
+Прогресс: 41/288; MPI; row-band; n=256; workers=4; repeat=3
+$ ./omp_matmul 256 4 row-band
+RESULT,row-band,4,256,0.001124000,3756133.006191970314831,0.000000000000e+00,YES,3293184
+Прогресс: 42/288; OpenMP; row-band; n=256; workers=4; repeat=3
+$ mpirun -np 8 ./mpi_matmul 256 row-band
+RESULT,row-band,8,256,0.000403000,3756133.006191947963089,2.131628207280e-14,YES,111525888
+Прогресс: 43/288; MPI; row-band; n=256; workers=8; repeat=1
+$ ./omp_matmul 256 8 row-band
+RESULT,row-band,8,256,0.000680000,3756133.006191970314831,0.000000000000e+00,YES,3358720
+Прогресс: 44/288; OpenMP; row-band; n=256; workers=8; repeat=1
+$ mpirun -np 8 ./mpi_matmul 256 row-band
+RESULT,row-band,8,256,0.000919000,3756133.006191947963089,2.131628207280e-14,YES,111673344
+Прогресс: 45/288; MPI; row-band; n=256; workers=8; repeat=2
+$ ./omp_matmul 256 8 row-band
+RESULT,row-band,8,256,0.000655000,3756133.006191970314831,0.000000000000e+00,YES,3358720
+Прогресс: 46/288; OpenMP; row-band; n=256; workers=8; repeat=2
+$ mpirun -np 8 ./mpi_matmul 256 row-band
+RESULT,row-band,8,256,0.000402000,3756133.006191947963089,2.131628207280e-14,YES,111722496
+Прогресс: 47/288; MPI; row-band; n=256; workers=8; repeat=3
+$ ./omp_matmul 256 8 row-band
+RESULT,row-band,8,256,0.000640000,3756133.006191970314831,0.000000000000e+00,YES,3358720
+Прогресс: 48/288; OpenMP; row-band; n=256; workers=8; repeat=3
+$ mpirun -np 1 ./mpi_matmul 384 row-band
+RESULT,row-band,1,384,0.010445000,12659210.653250796720386,2.842170943040e-14,YES,16138240
+Прогресс: 49/288; MPI; row-band; n=384; workers=1; repeat=1
+$ ./omp_matmul 384 1 row-band
+RESULT,row-band,1,384,0.012505000,12659210.653250796720386,0.000000000000e+00,YES,5210112
+Прогресс: 50/288; OpenMP; row-band; n=384; workers=1; repeat=1
+$ mpirun -np 1 ./mpi_matmul 384 row-band
+RESULT,row-band,1,384,0.010374000,12659210.653250796720386,2.842170943040e-14,YES,16089088
+Прогресс: 51/288; MPI; row-band; n=384; workers=1; repeat=2
+$ ./omp_matmul 384 1 row-band
+RESULT,row-band,1,384,0.012522000,12659210.653250796720386,0.000000000000e+00,YES,5210112
+Прогресс: 52/288; OpenMP; row-band; n=384; workers=1; repeat=2
+$ mpirun -np 1 ./mpi_matmul 384 row-band
+RESULT,row-band,1,384,0.010359000,12659210.653250796720386,2.842170943040e-14,YES,16072704
+Прогресс: 53/288; MPI; row-band; n=384; workers=1; repeat=3
+$ ./omp_matmul 384 1 row-band
+RESULT,row-band,1,384,0.012602000,12659210.653250796720386,0.000000000000e+00,YES,5210112
+Прогресс: 54/288; OpenMP; row-band; n=384; workers=1; repeat=3
+$ mpirun -np 2 ./mpi_matmul 384 row-band
+RESULT,row-band,2,384,0.005192000,12659210.653250662609935,2.842170943040e-14,YES,30621696
+Прогресс: 55/288; MPI; row-band; n=384; workers=2; repeat=1
+$ ./omp_matmul 384 2 row-band
+RESULT,row-band,2,384,0.007390000,12659210.653250796720386,0.000000000000e+00,YES,5226496
+Прогресс: 56/288; OpenMP; row-band; n=384; workers=2; repeat=1
+$ mpirun -np 2 ./mpi_matmul 384 row-band
+RESULT,row-band,2,384,0.005193000,12659210.653250662609935,2.842170943040e-14,YES,30621696
+Прогресс: 57/288; MPI; row-band; n=384; workers=2; repeat=2
+$ ./omp_matmul 384 2 row-band
+RESULT,row-band,2,384,0.006888000,12659210.653250796720386,0.000000000000e+00,YES,5226496
+Прогресс: 58/288; OpenMP; row-band; n=384; workers=2; repeat=2
+$ mpirun -np 2 ./mpi_matmul 384 row-band
+RESULT,row-band,2,384,0.005198000,12659210.653250662609935,2.842170943040e-14,YES,30638080
+Прогресс: 59/288; MPI; row-band; n=384; workers=2; repeat=3
+$ ./omp_matmul 384 2 row-band
+RESULT,row-band,2,384,0.006643000,12659210.653250796720386,0.000000000000e+00,YES,5226496
+Прогресс: 60/288; OpenMP; row-band; n=384; workers=2; repeat=3
+$ mpirun -np 4 ./mpi_matmul 384 row-band
+RESULT,row-band,4,384,0.002606000,12659210.653250839561224,2.842170943040e-14,YES,59998208
+Прогресс: 61/288; MPI; row-band; n=384; workers=4; repeat=1
+$ ./omp_matmul 384 4 row-band
+RESULT,row-band,4,384,0.003973000,12659210.653250796720386,0.000000000000e+00,YES,5259264
+Прогресс: 62/288; OpenMP; row-band; n=384; workers=4; repeat=1
+$ mpirun -np 4 ./mpi_matmul 384 row-band
+RESULT,row-band,4,384,0.002617000,12659210.653250839561224,2.842170943040e-14,YES,59752448
+Прогресс: 63/288; MPI; row-band; n=384; workers=4; repeat=2
+$ ./omp_matmul 384 4 row-band
+RESULT,row-band,4,384,0.003982000,12659210.653250796720386,0.000000000000e+00,YES,5259264
+Прогресс: 64/288; OpenMP; row-band; n=384; workers=4; repeat=2
+$ mpirun -np 4 ./mpi_matmul 384 row-band
+RESULT,row-band,4,384,0.002613000,12659210.653250839561224,2.842170943040e-14,YES,59817984
+Прогресс: 65/288; MPI; row-band; n=384; workers=4; repeat=3
+$ ./omp_matmul 384 4 row-band
+RESULT,row-band,4,384,0.003940000,12659210.653250796720386,0.000000000000e+00,YES,5259264
+Прогресс: 66/288; OpenMP; row-band; n=384; workers=4; repeat=3
+$ mpirun -np 8 ./mpi_matmul 384 row-band
+RESULT,row-band,8,384,0.001379000,12659210.653250817209482,2.842170943040e-14,YES,118128640
+Прогресс: 67/288; MPI; row-band; n=384; workers=8; repeat=1
+$ ./omp_matmul 384 8 row-band
+RESULT,row-band,8,384,0.001721000,12659210.653250796720386,0.000000000000e+00,YES,5324800
+Прогресс: 68/288; OpenMP; row-band; n=384; workers=8; repeat=1
+$ mpirun -np 8 ./mpi_matmul 384 row-band
+RESULT,row-band,8,384,0.001338000,12659210.653250817209482,2.842170943040e-14,YES,117997568
+Прогресс: 69/288; MPI; row-band; n=384; workers=8; repeat=2
+$ ./omp_matmul 384 8 row-band
+RESULT,row-band,8,384,0.001741000,12659210.653250796720386,0.000000000000e+00,YES,5324800
+Прогресс: 70/288; OpenMP; row-band; n=384; workers=8; repeat=2
+$ mpirun -np 8 ./mpi_matmul 384 row-band
+RESULT,row-band,8,384,0.001340000,12659210.653250817209482,2.842170943040e-14,YES,118341632
+Прогресс: 71/288; MPI; row-band; n=384; workers=8; repeat=3
+$ ./omp_matmul 384 8 row-band
+RESULT,row-band,8,384,0.001724000,12659210.653250796720386,0.000000000000e+00,YES,5324800
+Прогресс: 72/288; OpenMP; row-band; n=384; workers=8; repeat=3
+$ mpirun -np 1 ./mpi_matmul 128 blocked
+RESULT,blocked,1,128,0.001041000,471684.832817336136941,1.065814103640e-14,YES,12894208
+Прогресс: 73/288; MPI; blocked; n=128; workers=1; repeat=1
+$ ./omp_matmul 128 1 blocked
+RESULT,blocked,1,128,0.000888000,471684.832817336136941,0.000000000000e+00,YES,2064384
+Прогресс: 74/288; OpenMP; blocked; n=128; workers=1; repeat=1
+$ mpirun -np 1 ./mpi_matmul 128 blocked
+RESULT,blocked,1,128,0.001039000,471684.832817336136941,1.065814103640e-14,YES,12976128
+Прогресс: 75/288; MPI; blocked; n=128; workers=1; repeat=2
+$ ./omp_matmul 128 1 blocked
+RESULT,blocked,1,128,0.000888000,471684.832817336136941,0.000000000000e+00,YES,2064384
+Прогресс: 76/288; OpenMP; blocked; n=128; workers=1; repeat=2
+$ mpirun -np 1 ./mpi_matmul 128 blocked
+RESULT,blocked,1,128,0.001039000,471684.832817336136941,1.065814103640e-14,YES,12926976
+Прогресс: 77/288; MPI; blocked; n=128; workers=1; repeat=3
+$ ./omp_matmul 128 1 blocked
+RESULT,blocked,1,128,0.000892000,471684.832817336136941,0.000000000000e+00,YES,2064384
+Прогресс: 78/288; OpenMP; blocked; n=128; workers=1; repeat=3
+$ mpirun -np 2 ./mpi_matmul 128 blocked
+RESULT,blocked,2,128,0.000541000,471684.832817337242886,1.065814103640e-14,YES,26460160
+Прогресс: 79/288; MPI; blocked; n=128; workers=2; repeat=1
+$ ./omp_matmul 128 2 blocked
+RESULT,blocked,2,128,0.000651000,471684.832817336136941,0.000000000000e+00,YES,2080768
+Прогресс: 80/288; OpenMP; blocked; n=128; workers=2; repeat=1
+$ mpirun -np 2 ./mpi_matmul 128 blocked
+RESULT,blocked,2,128,0.000539000,471684.832817337242886,1.065814103640e-14,YES,26443776
+Прогресс: 81/288; MPI; blocked; n=128; workers=2; repeat=2
+$ ./omp_matmul 128 2 blocked
+RESULT,blocked,2,128,0.000496000,471684.832817336136941,0.000000000000e+00,YES,2080768
+Прогресс: 82/288; OpenMP; blocked; n=128; workers=2; repeat=2
+$ mpirun -np 2 ./mpi_matmul 128 blocked
+RESULT,blocked,2,128,0.000534000,471684.832817337242886,1.065814103640e-14,YES,26525696
+Прогресс: 83/288; MPI; blocked; n=128; workers=2; repeat=3
+$ ./omp_matmul 128 2 blocked
+RESULT,blocked,2,128,0.000645000,471684.832817336136941,0.000000000000e+00,YES,2080768
+Прогресс: 84/288; OpenMP; blocked; n=128; workers=2; repeat=3
+$ mpirun -np 4 ./mpi_matmul 128 blocked
+RESULT,blocked,4,128,0.000282000,471684.832817337475717,1.065814103640e-14,YES,53379072
+Прогресс: 85/288; MPI; blocked; n=128; workers=4; repeat=1
+$ ./omp_matmul 128 4 blocked
+RESULT,blocked,4,128,0.000290000,471684.832817336136941,0.000000000000e+00,YES,2113536
+Прогресс: 86/288; OpenMP; blocked; n=128; workers=4; repeat=1
+$ mpirun -np 4 ./mpi_matmul 128 blocked
+RESULT,blocked,4,128,0.000261000,471684.832817337475717,1.065814103640e-14,YES,53428224
+Прогресс: 87/288; MPI; blocked; n=128; workers=4; repeat=2
+$ ./omp_matmul 128 4 blocked
+RESULT,blocked,4,128,0.000351000,471684.832817336136941,0.000000000000e+00,YES,2113536
+Прогресс: 88/288; OpenMP; blocked; n=128; workers=4; repeat=2
+$ mpirun -np 4 ./mpi_matmul 128 blocked
+RESULT,blocked,4,128,0.000267000,471684.832817337475717,1.065814103640e-14,YES,53739520
+Прогресс: 89/288; MPI; blocked; n=128; workers=4; repeat=3
+$ ./omp_matmul 128 4 blocked
+RESULT,blocked,4,128,0.000275000,471684.832817336136941,0.000000000000e+00,YES,2113536
+Прогресс: 90/288; OpenMP; blocked; n=128; workers=4; repeat=3
+$ mpirun -np 8 ./mpi_matmul 128 blocked
+RESULT,blocked,8,128,0.000131000,471684.832817337475717,1.065814103640e-14,YES,107708416
+Прогресс: 91/288; MPI; blocked; n=128; workers=8; repeat=1
+$ ./omp_matmul 128 8 blocked
+RESULT,blocked,8,128,0.000394000,471684.832817336136941,0.000000000000e+00,YES,2179072
+Прогресс: 92/288; OpenMP; blocked; n=128; workers=8; repeat=1
+$ mpirun -np 8 ./mpi_matmul 128 blocked
+RESULT,blocked,8,128,0.000129000,471684.832817337475717,1.065814103640e-14,YES,107511808
+Прогресс: 93/288; MPI; blocked; n=128; workers=8; repeat=2
+$ ./omp_matmul 128 8 blocked
+RESULT,blocked,8,128,0.000392000,471684.832817336136941,0.000000000000e+00,YES,2179072
+Прогресс: 94/288; OpenMP; blocked; n=128; workers=8; repeat=2
+$ mpirun -np 8 ./mpi_matmul 128 blocked
+RESULT,blocked,8,128,0.000132000,471684.832817337475717,1.065814103640e-14,YES,107872256
+Прогресс: 95/288; MPI; blocked; n=128; workers=8; repeat=3
+$ ./omp_matmul 128 8 blocked
+RESULT,blocked,8,128,0.000393000,471684.832817336136941,0.000000000000e+00,YES,2179072
+Прогресс: 96/288; OpenMP; blocked; n=128; workers=8; repeat=3
+$ mpirun -np 1 ./mpi_matmul 256 blocked
+RESULT,blocked,1,256,0.008436000,3756133.006191970314831,2.131628207280e-14,YES,14024704
+Прогресс: 97/288; MPI; blocked; n=256; workers=1; repeat=1
+$ ./omp_matmul 256 1 blocked
+RESULT,blocked,1,256,0.007101000,3756133.006191970314831,0.000000000000e+00,YES,3244032
+Прогресс: 98/288; OpenMP; blocked; n=256; workers=1; repeat=1
+$ mpirun -np 1 ./mpi_matmul 256 blocked
+RESULT,blocked,1,256,0.008458000,3756133.006191970314831,2.131628207280e-14,YES,14123008
+Прогресс: 99/288; MPI; blocked; n=256; workers=1; repeat=2
+$ ./omp_matmul 256 1 blocked
+RESULT,blocked,1,256,0.007146000,3756133.006191970314831,0.000000000000e+00,YES,3244032
+Прогресс: 100/288; OpenMP; blocked; n=256; workers=1; repeat=2
+$ mpirun -np 1 ./mpi_matmul 256 blocked
+RESULT,blocked,1,256,0.008416000,3756133.006191970314831,2.131628207280e-14,YES,14139392
+Прогресс: 101/288; MPI; blocked; n=256; workers=1; repeat=3
+$ ./omp_matmul 256 1 blocked
+RESULT,blocked,1,256,0.007119000,3756133.006191970314831,0.000000000000e+00,YES,3244032
+Прогресс: 102/288; OpenMP; blocked; n=256; workers=1; repeat=3
+$ mpirun -np 2 ./mpi_matmul 256 blocked
+RESULT,blocked,2,256,0.004212000,3756133.006191928870976,2.131628207280e-14,YES,27852800
+Прогресс: 103/288; MPI; blocked; n=256; workers=2; repeat=1
+$ ./omp_matmul 256 2 blocked
+RESULT,blocked,2,256,0.003636000,3756133.006191970314831,0.000000000000e+00,YES,3260416
+Прогресс: 104/288; OpenMP; blocked; n=256; workers=2; repeat=1
+$ mpirun -np 2 ./mpi_matmul 256 blocked
+RESULT,blocked,2,256,0.004236000,3756133.006191928870976,2.131628207280e-14,YES,27918336
+Прогресс: 105/288; MPI; blocked; n=256; workers=2; repeat=2
+$ ./omp_matmul 256 2 blocked
+RESULT,blocked,2,256,0.003640000,3756133.006191970314831,0.000000000000e+00,YES,3260416
+Прогресс: 106/288; OpenMP; blocked; n=256; workers=2; repeat=2
+$ mpirun -np 2 ./mpi_matmul 256 blocked
+RESULT,blocked,2,256,0.004214000,3756133.006191928870976,2.131628207280e-14,YES,28065792
+Прогресс: 107/288; MPI; blocked; n=256; workers=2; repeat=3
+$ ./omp_matmul 256 2 blocked
+RESULT,blocked,2,256,0.003910000,3756133.006191970314831,0.000000000000e+00,YES,3260416
+Прогресс: 108/288; OpenMP; blocked; n=256; workers=2; repeat=3
+$ mpirun -np 4 ./mpi_matmul 256 blocked
+RESULT,blocked,4,256,0.002109000,3756133.006191963329911,2.131628207280e-14,YES,56000512
+Прогресс: 109/288; MPI; blocked; n=256; workers=4; repeat=1
+$ ./omp_matmul 256 4 blocked
+RESULT,blocked,4,256,0.001852000,3756133.006191970314831,0.000000000000e+00,YES,3293184
+Прогресс: 110/288; OpenMP; blocked; n=256; workers=4; repeat=1
+$ mpirun -np 4 ./mpi_matmul 256 blocked
+RESULT,blocked,4,256,0.002139000,3756133.006191963329911,2.131628207280e-14,YES,55853056
+Прогресс: 111/288; MPI; blocked; n=256; workers=4; repeat=2
+$ ./omp_matmul 256 4 blocked
+RESULT,blocked,4,256,0.001858000,3756133.006191970314831,0.000000000000e+00,YES,3293184
+Прогресс: 112/288; OpenMP; blocked; n=256; workers=4; repeat=2
+$ mpirun -np 4 ./mpi_matmul 256 blocked
+RESULT,blocked,4,256,0.002140000,3756133.006191963329911,2.131628207280e-14,YES,55902208
+Прогресс: 113/288; MPI; blocked; n=256; workers=4; repeat=3
+$ ./omp_matmul 256 4 blocked
+RESULT,blocked,4,256,0.001856000,3756133.006191970314831,0.000000000000e+00,YES,3293184
+Прогресс: 114/288; OpenMP; blocked; n=256; workers=4; repeat=3
+$ mpirun -np 8 ./mpi_matmul 256 blocked
+RESULT,blocked,8,256,0.001053000,3756133.006191947963089,2.131628207280e-14,YES,111493120
+Прогресс: 115/288; MPI; blocked; n=256; workers=8; repeat=1
+$ ./omp_matmul 256 8 blocked
+RESULT,blocked,8,256,0.001089000,3756133.006191970314831,0.000000000000e+00,YES,3358720
+Прогресс: 116/288; OpenMP; blocked; n=256; workers=8; repeat=1
+$ mpirun -np 8 ./mpi_matmul 256 blocked
+RESULT,blocked,8,256,0.001098000,3756133.006191947963089,2.131628207280e-14,YES,111837184
+Прогресс: 117/288; MPI; blocked; n=256; workers=8; repeat=2
+$ ./omp_matmul 256 8 blocked
+RESULT,blocked,8,256,0.001733000,3756133.006191970314831,0.000000000000e+00,YES,3358720
+Прогресс: 118/288; OpenMP; blocked; n=256; workers=8; repeat=2
+$ mpirun -np 8 ./mpi_matmul 256 blocked
+RESULT,blocked,8,256,0.001057000,3756133.006191947963089,2.131628207280e-14,YES,111575040
+Прогресс: 119/288; MPI; blocked; n=256; workers=8; repeat=3
+$ ./omp_matmul 256 8 blocked
+RESULT,blocked,8,256,0.001328000,3756133.006191970314831,0.000000000000e+00,YES,3358720
+Прогресс: 120/288; OpenMP; blocked; n=256; workers=8; repeat=3
+$ mpirun -np 1 ./mpi_matmul 384 blocked
+RESULT,blocked,1,384,0.027989000,12659210.653250796720386,2.842170943040e-14,YES,16072704
+Прогресс: 121/288; MPI; blocked; n=384; workers=1; repeat=1
+$ ./omp_matmul 384 1 blocked
+RESULT,blocked,1,384,0.023835000,12659210.653250796720386,0.000000000000e+00,YES,5210112
+Прогресс: 122/288; OpenMP; blocked; n=384; workers=1; repeat=1
+$ mpirun -np 1 ./mpi_matmul 384 blocked
+RESULT,blocked,1,384,0.027989000,12659210.653250796720386,2.842170943040e-14,YES,16089088
+Прогресс: 123/288; MPI; blocked; n=384; workers=1; repeat=2
+$ ./omp_matmul 384 1 blocked
+RESULT,blocked,1,384,0.023856000,12659210.653250796720386,0.000000000000e+00,YES,5210112
+Прогресс: 124/288; OpenMP; blocked; n=384; workers=1; repeat=2
+$ mpirun -np 1 ./mpi_matmul 384 blocked
+RESULT,blocked,1,384,0.027961000,12659210.653250796720386,2.842170943040e-14,YES,16121856
+Прогресс: 125/288; MPI; blocked; n=384; workers=1; repeat=3
+$ ./omp_matmul 384 1 blocked
+RESULT,blocked,1,384,0.032849000,12659210.653250796720386,0.000000000000e+00,YES,5210112
+Прогресс: 126/288; OpenMP; blocked; n=384; workers=1; repeat=3
+$ mpirun -np 2 ./mpi_matmul 384 blocked
+RESULT,blocked,2,384,0.014006000,12659210.653250662609935,2.842170943040e-14,YES,30670848
+Прогресс: 127/288; MPI; blocked; n=384; workers=2; repeat=1
+$ ./omp_matmul 384 2 blocked
+RESULT,blocked,2,384,0.012070000,12659210.653250796720386,0.000000000000e+00,YES,5226496
+Прогресс: 128/288; OpenMP; blocked; n=384; workers=2; repeat=1
+$ mpirun -np 2 ./mpi_matmul 384 blocked
+RESULT,blocked,2,384,0.014157000,12659210.653250662609935,2.842170943040e-14,YES,30670848
+Прогресс: 129/288; MPI; blocked; n=384; workers=2; repeat=2
+$ ./omp_matmul 384 2 blocked
+RESULT,blocked,2,384,0.012077000,12659210.653250796720386,0.000000000000e+00,YES,5226496
+Прогресс: 130/288; OpenMP; blocked; n=384; workers=2; repeat=2
+$ mpirun -np 2 ./mpi_matmul 384 blocked
+RESULT,blocked,2,384,0.013969000,12659210.653250662609935,2.842170943040e-14,YES,30556160
+Прогресс: 131/288; MPI; blocked; n=384; workers=2; repeat=3
+$ ./omp_matmul 384 2 blocked
+RESULT,blocked,2,384,0.012028000,12659210.653250796720386,0.000000000000e+00,YES,5226496
+Прогресс: 132/288; OpenMP; blocked; n=384; workers=2; repeat=3
+$ mpirun -np 4 ./mpi_matmul 384 blocked
+RESULT,blocked,4,384,0.007029000,12659210.653250839561224,2.842170943040e-14,YES,59998208
+Прогресс: 133/288; MPI; blocked; n=384; workers=4; repeat=1
+$ ./omp_matmul 384 4 blocked
+RESULT,blocked,4,384,0.008289000,12659210.653250796720386,0.000000000000e+00,YES,5259264
+Прогресс: 134/288; OpenMP; blocked; n=384; workers=4; repeat=1
+$ mpirun -np 4 ./mpi_matmul 384 blocked
+RESULT,blocked,4,384,0.006999000,12659210.653250839561224,2.842170943040e-14,YES,60030976
+Прогресс: 135/288; MPI; blocked; n=384; workers=4; repeat=2
+$ ./omp_matmul 384 4 blocked
+RESULT,blocked,4,384,0.008221000,12659210.653250796720386,0.000000000000e+00,YES,5259264
+Прогресс: 136/288; OpenMP; blocked; n=384; workers=4; repeat=2
+$ mpirun -np 4 ./mpi_matmul 384 blocked
+RESULT,blocked,4,384,0.007281000,12659210.653250839561224,2.842170943040e-14,YES,59736064
+Прогресс: 137/288; MPI; blocked; n=384; workers=4; repeat=3
+$ ./omp_matmul 384 4 blocked
+RESULT,blocked,4,384,0.006058000,12659210.653250796720386,0.000000000000e+00,YES,5259264
+Прогресс: 138/288; OpenMP; blocked; n=384; workers=4; repeat=3
+$ mpirun -np 8 ./mpi_matmul 384 blocked
+RESULT,blocked,8,384,0.003546000,12659210.653250817209482,2.842170943040e-14,YES,118013952
+Прогресс: 139/288; MPI; blocked; n=384; workers=8; repeat=1
+$ ./omp_matmul 384 8 blocked
+RESULT,blocked,8,384,0.004128000,12659210.653250796720386,0.000000000000e+00,YES,5324800
+Прогресс: 140/288; OpenMP; blocked; n=384; workers=8; repeat=1
+$ mpirun -np 8 ./mpi_matmul 384 blocked
+RESULT,blocked,8,384,0.003547000,12659210.653250817209482,2.842170943040e-14,YES,118046720
+Прогресс: 141/288; MPI; blocked; n=384; workers=8; repeat=2
+$ ./omp_matmul 384 8 blocked
+RESULT,blocked,8,384,0.004126000,12659210.653250796720386,0.000000000000e+00,YES,5324800
+Прогресс: 142/288; OpenMP; blocked; n=384; workers=8; repeat=2
+$ mpirun -np 8 ./mpi_matmul 384 blocked
+RESULT,blocked,8,384,0.003504000,12659210.653250817209482,2.842170943040e-14,YES,118030336
+Прогресс: 143/288; MPI; blocked; n=384; workers=8; repeat=3
+$ ./omp_matmul 384 8 blocked
+RESULT,blocked,8,384,0.004211000,12659210.653250796720386,0.000000000000e+00,YES,5324800
+Прогресс: 144/288; OpenMP; blocked; n=384; workers=8; repeat=3
+$ mpirun -np 1 ./mpi_matmul 128 cache-blocked
+RESULT,cache-blocked,1,128,0.000485000,471684.832817336136941,1.065814103640e-14,YES,13008896
+Прогресс: 145/288; MPI; cache-blocked; n=128; workers=1; repeat=1
+$ ./omp_matmul 128 1 cache-blocked
+RESULT,cache-blocked,1,128,0.000637000,471684.832817336136941,0.000000000000e+00,YES,2064384
+Прогресс: 146/288; OpenMP; cache-blocked; n=128; workers=1; repeat=1
+$ mpirun -np 1 ./mpi_matmul 128 cache-blocked
+RESULT,cache-blocked,1,128,0.000467000,471684.832817336136941,1.065814103640e-14,YES,12877824
+Прогресс: 147/288; MPI; cache-blocked; n=128; workers=1; repeat=2
+$ ./omp_matmul 128 1 cache-blocked
+RESULT,cache-blocked,1,128,0.000631000,471684.832817336136941,0.000000000000e+00,YES,2064384
+Прогресс: 148/288; OpenMP; cache-blocked; n=128; workers=1; repeat=2
+$ mpirun -np 1 ./mpi_matmul 128 cache-blocked
+RESULT,cache-blocked,1,128,0.000468000,471684.832817336136941,1.065814103640e-14,YES,12926976
+Прогресс: 149/288; MPI; cache-blocked; n=128; workers=1; repeat=3
+$ ./omp_matmul 128 1 cache-blocked
+RESULT,cache-blocked,1,128,0.000627000,471684.832817336136941,0.000000000000e+00,YES,2064384
+Прогресс: 150/288; OpenMP; cache-blocked; n=128; workers=1; repeat=3
+$ mpirun -np 2 ./mpi_matmul 128 cache-blocked
+RESULT,cache-blocked,2,128,0.000246000,471684.832817337242886,1.065814103640e-14,YES,26443776
+Прогресс: 151/288; MPI; cache-blocked; n=128; workers=2; repeat=1
+$ ./omp_matmul 128 2 cache-blocked
+RESULT,cache-blocked,2,128,0.000357000,471684.832817336136941,0.000000000000e+00,YES,2080768
+Прогресс: 152/288; OpenMP; cache-blocked; n=128; workers=2; repeat=1
+$ mpirun -np 2 ./mpi_matmul 128 cache-blocked
+RESULT,cache-blocked,2,128,0.000234000,471684.832817337242886,1.065814103640e-14,YES,26361856
+Прогресс: 153/288; MPI; cache-blocked; n=128; workers=2; repeat=2
+$ ./omp_matmul 128 2 cache-blocked
+RESULT,cache-blocked,2,128,0.000356000,471684.832817336136941,0.000000000000e+00,YES,2080768
+Прогресс: 154/288; OpenMP; cache-blocked; n=128; workers=2; repeat=2
+$ mpirun -np 2 ./mpi_matmul 128 cache-blocked
+RESULT,cache-blocked,2,128,0.000233000,471684.832817337242886,1.065814103640e-14,YES,26345472
+Прогресс: 155/288; MPI; cache-blocked; n=128; workers=2; repeat=3
+$ ./omp_matmul 128 2 cache-blocked
+RESULT,cache-blocked,2,128,0.000368000,471684.832817336136941,0.000000000000e+00,YES,2080768
+Прогресс: 156/288; OpenMP; cache-blocked; n=128; workers=2; repeat=3
+$ mpirun -np 4 ./mpi_matmul 128 cache-blocked
+RESULT,cache-blocked,4,128,0.000119000,471684.832817337475717,1.065814103640e-14,YES,53477376
+Прогресс: 157/288; MPI; cache-blocked; n=128; workers=4; repeat=1
+$ ./omp_matmul 128 4 cache-blocked
+RESULT,cache-blocked,4,128,0.000234000,471684.832817336136941,0.000000000000e+00,YES,2113536
+Прогресс: 158/288; OpenMP; cache-blocked; n=128; workers=4; repeat=1
+$ mpirun -np 4 ./mpi_matmul 128 cache-blocked
+RESULT,cache-blocked,4,128,0.000118000,471684.832817337475717,1.065814103640e-14,YES,53608448
+Прогресс: 159/288; MPI; cache-blocked; n=128; workers=4; repeat=2
+$ ./omp_matmul 128 4 cache-blocked
+RESULT,cache-blocked,4,128,0.000220000,471684.832817336136941,0.000000000000e+00,YES,2113536
+Прогресс: 160/288; OpenMP; cache-blocked; n=128; workers=4; repeat=2
+$ mpirun -np 4 ./mpi_matmul 128 cache-blocked
+RESULT,cache-blocked,4,128,0.000137000,471684.832817337475717,1.065814103640e-14,YES,53411840
+Прогресс: 161/288; MPI; cache-blocked; n=128; workers=4; repeat=3
+$ ./omp_matmul 128 4 cache-blocked
+RESULT,cache-blocked,4,128,0.000221000,471684.832817336136941,0.000000000000e+00,YES,2113536
+Прогресс: 162/288; OpenMP; cache-blocked; n=128; workers=4; repeat=3
+$ mpirun -np 8 ./mpi_matmul 128 cache-blocked
+RESULT,cache-blocked,8,128,0.000060000,471684.832817337475717,1.065814103640e-14,YES,107741184
+Прогресс: 163/288; MPI; cache-blocked; n=128; workers=8; repeat=1
+$ ./omp_matmul 128 8 cache-blocked
+RESULT,cache-blocked,8,128,0.000291000,471684.832817336136941,0.000000000000e+00,YES,2179072
+Прогресс: 164/288; OpenMP; cache-blocked; n=128; workers=8; repeat=1
+$ mpirun -np 8 ./mpi_matmul 128 cache-blocked
+RESULT,cache-blocked,8,128,0.000094000,471684.832817337475717,1.065814103640e-14,YES,107724800
+Прогресс: 165/288; MPI; cache-blocked; n=128; workers=8; repeat=2
+$ ./omp_matmul 128 8 cache-blocked
+RESULT,cache-blocked,8,128,0.000340000,471684.832817336136941,0.000000000000e+00,YES,2179072
+Прогресс: 166/288; OpenMP; cache-blocked; n=128; workers=8; repeat=2
+$ mpirun -np 8 ./mpi_matmul 128 cache-blocked
+RESULT,cache-blocked,8,128,0.000105000,471684.832817337475717,1.065814103640e-14,YES,107839488
+Прогресс: 167/288; MPI; cache-blocked; n=128; workers=8; repeat=3
+$ ./omp_matmul 128 8 cache-blocked
+RESULT,cache-blocked,8,128,0.000274000,471684.832817336136941,0.000000000000e+00,YES,2179072
+Прогресс: 168/288; OpenMP; cache-blocked; n=128; workers=8; repeat=3
+$ mpirun -np 1 ./mpi_matmul 256 cache-blocked
+RESULT,cache-blocked,1,256,0.003730000,3756133.006191970314831,2.131628207280e-14,YES,14057472
+Прогресс: 169/288; MPI; cache-blocked; n=256; workers=1; repeat=1
+$ ./omp_matmul 256 1 cache-blocked
+RESULT,cache-blocked,1,256,0.005621000,3756133.006191970314831,0.000000000000e+00,YES,3244032
+Прогресс: 170/288; OpenMP; cache-blocked; n=256; workers=1; repeat=1
+$ mpirun -np 1 ./mpi_matmul 256 cache-blocked
+RESULT,cache-blocked,1,256,0.003716000,3756133.006191970314831,2.131628207280e-14,YES,14139392
+Прогресс: 171/288; MPI; cache-blocked; n=256; workers=1; repeat=2
+$ ./omp_matmul 256 1 cache-blocked
+RESULT,cache-blocked,1,256,0.005572000,3756133.006191970314831,0.000000000000e+00,YES,3244032
+Прогресс: 172/288; OpenMP; cache-blocked; n=256; workers=1; repeat=2
+$ mpirun -np 1 ./mpi_matmul 256 cache-blocked
+RESULT,cache-blocked,1,256,0.003728000,3756133.006191970314831,2.131628207280e-14,YES,14106624
+Прогресс: 173/288; MPI; cache-blocked; n=256; workers=1; repeat=3
+$ ./omp_matmul 256 1 cache-blocked
+RESULT,cache-blocked,1,256,0.005599000,3756133.006191970314831,0.000000000000e+00,YES,3244032
+Прогресс: 174/288; OpenMP; cache-blocked; n=256; workers=1; repeat=3
+$ mpirun -np 2 ./mpi_matmul 256 cache-blocked
+RESULT,cache-blocked,2,256,0.001878000,3756133.006191928870976,2.131628207280e-14,YES,27901952
+Прогресс: 175/288; MPI; cache-blocked; n=256; workers=2; repeat=1
+$ ./omp_matmul 256 2 cache-blocked
+RESULT,cache-blocked,2,256,0.002890000,3756133.006191970314831,0.000000000000e+00,YES,3260416
+Прогресс: 176/288; OpenMP; cache-blocked; n=256; workers=2; repeat=1
+$ mpirun -np 2 ./mpi_matmul 256 cache-blocked
+RESULT,cache-blocked,2,256,0.001871000,3756133.006191928870976,2.131628207280e-14,YES,28098560
+Прогресс: 177/288; MPI; cache-blocked; n=256; workers=2; repeat=2
+$ ./omp_matmul 256 2 cache-blocked
+RESULT,cache-blocked,2,256,0.002894000,3756133.006191970314831,0.000000000000e+00,YES,3260416
+Прогресс: 178/288; OpenMP; cache-blocked; n=256; workers=2; repeat=2
+$ mpirun -np 2 ./mpi_matmul 256 cache-blocked
+RESULT,cache-blocked,2,256,0.001908000,3756133.006191928870976,2.131628207280e-14,YES,27918336
+Прогресс: 179/288; MPI; cache-blocked; n=256; workers=2; repeat=3
+$ ./omp_matmul 256 2 cache-blocked
+RESULT,cache-blocked,2,256,0.002908000,3756133.006191970314831,0.000000000000e+00,YES,3260416
+Прогресс: 180/288; OpenMP; cache-blocked; n=256; workers=2; repeat=3
+$ mpirun -np 4 ./mpi_matmul 256 cache-blocked
+RESULT,cache-blocked,4,256,0.000940000,3756133.006191963329911,2.131628207280e-14,YES,56066048
+Прогресс: 181/288; MPI; cache-blocked; n=256; workers=4; repeat=1
+$ ./omp_matmul 256 4 cache-blocked
+RESULT,cache-blocked,4,256,0.001532000,3756133.006191970314831,0.000000000000e+00,YES,3293184
+Прогресс: 182/288; OpenMP; cache-blocked; n=256; workers=4; repeat=1
+$ mpirun -np 4 ./mpi_matmul 256 cache-blocked
+RESULT,cache-blocked,4,256,0.000940000,3756133.006191963329911,2.131628207280e-14,YES,56049664
+Прогресс: 183/288; MPI; cache-blocked; n=256; workers=4; repeat=2
+$ ./omp_matmul 256 4 cache-blocked
+RESULT,cache-blocked,4,256,0.001502000,3756133.006191970314831,0.000000000000e+00,YES,3293184
+Прогресс: 184/288; OpenMP; cache-blocked; n=256; workers=4; repeat=2
+$ mpirun -np 4 ./mpi_matmul 256 cache-blocked
+RESULT,cache-blocked,4,256,0.000944000,3756133.006191963329911,2.131628207280e-14,YES,55640064
+Прогресс: 185/288; MPI; cache-blocked; n=256; workers=4; repeat=3
+$ ./omp_matmul 256 4 cache-blocked
+RESULT,cache-blocked,4,256,0.001500000,3756133.006191970314831,0.000000000000e+00,YES,3293184
+Прогресс: 186/288; OpenMP; cache-blocked; n=256; workers=4; repeat=3
+$ mpirun -np 8 ./mpi_matmul 256 cache-blocked
+RESULT,cache-blocked,8,256,0.000472000,3756133.006191947963089,2.131628207280e-14,YES,111755264
+Прогресс: 187/288; MPI; cache-blocked; n=256; workers=8; repeat=1
+$ ./omp_matmul 256 8 cache-blocked
+RESULT,cache-blocked,8,256,0.000984000,3756133.006191970314831,0.000000000000e+00,YES,3358720
+Прогресс: 188/288; OpenMP; cache-blocked; n=256; workers=8; repeat=1
+$ mpirun -np 8 ./mpi_matmul 256 cache-blocked
+RESULT,cache-blocked,8,256,0.000524000,3756133.006191947963089,2.131628207280e-14,YES,111509504
+Прогресс: 189/288; MPI; cache-blocked; n=256; workers=8; repeat=2
+$ ./omp_matmul 256 8 cache-blocked
+RESULT,cache-blocked,8,256,0.000967000,3756133.006191970314831,0.000000000000e+00,YES,3358720
+Прогресс: 190/288; OpenMP; cache-blocked; n=256; workers=8; repeat=2
+$ mpirun -np 8 ./mpi_matmul 256 cache-blocked
+RESULT,cache-blocked,8,256,0.000523000,3756133.006191947963089,2.131628207280e-14,YES,111198208
+Прогресс: 191/288; MPI; cache-blocked; n=256; workers=8; repeat=3
+$ ./omp_matmul 256 8 cache-blocked
+RESULT,cache-blocked,8,256,0.000986000,3756133.006191970314831,0.000000000000e+00,YES,3358720
+Прогресс: 192/288; OpenMP; cache-blocked; n=256; workers=8; repeat=3
+$ mpirun -np 1 ./mpi_matmul 384 cache-blocked
+RESULT,cache-blocked,1,384,0.012571000,12659210.653250796720386,2.842170943040e-14,YES,16023552
+Прогресс: 193/288; MPI; cache-blocked; n=384; workers=1; repeat=1
+$ ./omp_matmul 384 1 cache-blocked
+RESULT,cache-blocked,1,384,0.020089000,12659210.653250796720386,0.000000000000e+00,YES,5210112
+Прогресс: 194/288; OpenMP; cache-blocked; n=384; workers=1; repeat=1
+$ mpirun -np 1 ./mpi_matmul 384 cache-blocked
+RESULT,cache-blocked,1,384,0.012543000,12659210.653250796720386,2.842170943040e-14,YES,16154624
+Прогресс: 195/288; MPI; cache-blocked; n=384; workers=1; repeat=2
+$ ./omp_matmul 384 1 cache-blocked
+RESULT,cache-blocked,1,384,0.019675000,12659210.653250796720386,0.000000000000e+00,YES,5210112
+Прогресс: 196/288; OpenMP; cache-blocked; n=384; workers=1; repeat=2
+$ mpirun -np 1 ./mpi_matmul 384 cache-blocked
+RESULT,cache-blocked,1,384,0.012572000,12659210.653250796720386,2.842170943040e-14,YES,16072704
+Прогресс: 197/288; MPI; cache-blocked; n=384; workers=1; repeat=3
+$ ./omp_matmul 384 1 cache-blocked
+RESULT,cache-blocked,1,384,0.019688000,12659210.653250796720386,0.000000000000e+00,YES,5210112
+Прогресс: 198/288; OpenMP; cache-blocked; n=384; workers=1; repeat=3
+$ mpirun -np 2 ./mpi_matmul 384 cache-blocked
+RESULT,cache-blocked,2,384,0.006304000,12659210.653250662609935,2.842170943040e-14,YES,30556160
+Прогресс: 199/288; MPI; cache-blocked; n=384; workers=2; repeat=1
+$ ./omp_matmul 384 2 cache-blocked
+RESULT,cache-blocked,2,384,0.010281000,12659210.653250796720386,0.000000000000e+00,YES,5226496
+Прогресс: 200/288; OpenMP; cache-blocked; n=384; workers=2; repeat=1
+$ mpirun -np 2 ./mpi_matmul 384 cache-blocked
+RESULT,cache-blocked,2,384,0.006301000,12659210.653250662609935,2.842170943040e-14,YES,30605312
+Прогресс: 201/288; MPI; cache-blocked; n=384; workers=2; repeat=2
+$ ./omp_matmul 384 2 cache-blocked
+RESULT,cache-blocked,2,384,0.010177000,12659210.653250796720386,0.000000000000e+00,YES,5226496
+Прогресс: 202/288; OpenMP; cache-blocked; n=384; workers=2; repeat=2
+$ mpirun -np 2 ./mpi_matmul 384 cache-blocked
+RESULT,cache-blocked,2,384,0.006301000,12659210.653250662609935,2.842170943040e-14,YES,30720000
+Прогресс: 203/288; MPI; cache-blocked; n=384; workers=2; repeat=3
+$ ./omp_matmul 384 2 cache-blocked
+RESULT,cache-blocked,2,384,0.010236000,12659210.653250796720386,0.000000000000e+00,YES,5226496
+Прогресс: 204/288; OpenMP; cache-blocked; n=384; workers=2; repeat=3
+$ mpirun -np 4 ./mpi_matmul 384 cache-blocked
+RESULT,cache-blocked,4,384,0.003161000,12659210.653250839561224,2.842170943040e-14,YES,59785216
+Прогресс: 205/288; MPI; cache-blocked; n=384; workers=4; repeat=1
+$ ./omp_matmul 384 4 cache-blocked
+RESULT,cache-blocked,4,384,0.005157000,12659210.653250796720386,0.000000000000e+00,YES,5259264
+Прогресс: 206/288; OpenMP; cache-blocked; n=384; workers=4; repeat=1
+$ mpirun -np 4 ./mpi_matmul 384 cache-blocked
+RESULT,cache-blocked,4,384,0.003166000,12659210.653250839561224,2.842170943040e-14,YES,59736064
+Прогресс: 207/288; MPI; cache-blocked; n=384; workers=4; repeat=2
+$ ./omp_matmul 384 4 cache-blocked
+RESULT,cache-blocked,4,384,0.005087000,12659210.653250796720386,0.000000000000e+00,YES,5259264
+Прогресс: 208/288; OpenMP; cache-blocked; n=384; workers=4; repeat=2
+$ mpirun -np 4 ./mpi_matmul 384 cache-blocked
+RESULT,cache-blocked,4,384,0.003195000,12659210.653250839561224,2.842170943040e-14,YES,59867136
+Прогресс: 209/288; MPI; cache-blocked; n=384; workers=4; repeat=3
+$ ./omp_matmul 384 4 cache-blocked
+RESULT,cache-blocked,4,384,0.005036000,12659210.653250796720386,0.000000000000e+00,YES,5259264
+Прогресс: 210/288; OpenMP; cache-blocked; n=384; workers=4; repeat=3
+$ mpirun -np 8 ./mpi_matmul 384 cache-blocked
+RESULT,cache-blocked,8,384,0.001603000,12659210.653250817209482,2.842170943040e-14,YES,118013952
+Прогресс: 211/288; MPI; cache-blocked; n=384; workers=8; repeat=1
+$ ./omp_matmul 384 8 cache-blocked
+RESULT,cache-blocked,8,384,0.003590000,12659210.653250796720386,0.000000000000e+00,YES,5324800
+Прогресс: 212/288; OpenMP; cache-blocked; n=384; workers=8; repeat=1
+$ mpirun -np 8 ./mpi_matmul 384 cache-blocked
+RESULT,cache-blocked,8,384,0.001596000,12659210.653250817209482,2.842170943040e-14,YES,118145024
+Прогресс: 213/288; MPI; cache-blocked; n=384; workers=8; repeat=2
+$ ./omp_matmul 384 8 cache-blocked
+RESULT,cache-blocked,8,384,0.003472000,12659210.653250796720386,0.000000000000e+00,YES,5324800
+Прогресс: 214/288; OpenMP; cache-blocked; n=384; workers=8; repeat=2
+$ mpirun -np 8 ./mpi_matmul 384 cache-blocked
+RESULT,cache-blocked,8,384,0.001639000,12659210.653250817209482,2.842170943040e-14,YES,117981184
+Прогресс: 215/288; MPI; cache-blocked; n=384; workers=8; repeat=3
+$ ./omp_matmul 384 8 cache-blocked
+RESULT,cache-blocked,8,384,0.003489000,12659210.653250796720386,0.000000000000e+00,YES,5324800
+Прогресс: 216/288; OpenMP; cache-blocked; n=384; workers=8; repeat=3
+$ mpirun -np 1 ./mpi_matmul 128 row-access
+RESULT,row-access,1,128,0.001269000,471684.832817336136941,0.000000000000e+00,YES,13107200
+Прогресс: 217/288; MPI; row-access; n=128; workers=1; repeat=1
+$ ./omp_matmul 128 1 row-access
+RESULT,row-access,1,128,0.001483000,471684.832817336136941,0.000000000000e+00,YES,2195456
+Прогресс: 218/288; OpenMP; row-access; n=128; workers=1; repeat=1
+$ mpirun -np 1 ./mpi_matmul 128 row-access
+RESULT,row-access,1,128,0.001273000,471684.832817336136941,0.000000000000e+00,YES,13058048
+Прогресс: 219/288; MPI; row-access; n=128; workers=1; repeat=2
+$ ./omp_matmul 128 1 row-access
+RESULT,row-access,1,128,0.001468000,471684.832817336136941,0.000000000000e+00,YES,2195456
+Прогресс: 220/288; OpenMP; row-access; n=128; workers=1; repeat=2
+$ mpirun -np 1 ./mpi_matmul 128 row-access
+RESULT,row-access,1,128,0.001272000,471684.832817336136941,0.000000000000e+00,YES,12943360
+Прогресс: 221/288; MPI; row-access; n=128; workers=1; repeat=3
+$ ./omp_matmul 128 1 row-access
+RESULT,row-access,1,128,0.001520000,471684.832817336136941,0.000000000000e+00,YES,2195456
+Прогресс: 222/288; OpenMP; row-access; n=128; workers=1; repeat=3
+$ mpirun -np 2 ./mpi_matmul 128 row-access
+RESULT,row-access,2,128,0.000637000,471684.832817337242886,0.000000000000e+00,YES,26722304
+Прогресс: 223/288; MPI; row-access; n=128; workers=2; repeat=1
+$ ./omp_matmul 128 2 row-access
+RESULT,row-access,2,128,0.000772000,471684.832817336136941,0.000000000000e+00,YES,2211840
+Прогресс: 224/288; OpenMP; row-access; n=128; workers=2; repeat=1
+$ mpirun -np 2 ./mpi_matmul 128 row-access
+RESULT,row-access,2,128,0.000652000,471684.832817337242886,0.000000000000e+00,YES,26689536
+Прогресс: 225/288; MPI; row-access; n=128; workers=2; repeat=2
+$ ./omp_matmul 128 2 row-access
+RESULT,row-access,2,128,0.000769000,471684.832817336136941,0.000000000000e+00,YES,2211840
+Прогресс: 226/288; OpenMP; row-access; n=128; workers=2; repeat=2
+$ mpirun -np 2 ./mpi_matmul 128 row-access
+RESULT,row-access,2,128,0.000636000,471684.832817337242886,0.000000000000e+00,YES,26771456
+Прогресс: 227/288; MPI; row-access; n=128; workers=2; repeat=3
+$ ./omp_matmul 128 2 row-access
+RESULT,row-access,2,128,0.000796000,471684.832817336136941,0.000000000000e+00,YES,2211840
+Прогресс: 228/288; OpenMP; row-access; n=128; workers=2; repeat=3
+$ mpirun -np 4 ./mpi_matmul 128 row-access
+RESULT,row-access,4,128,0.000324000,471684.832817337475717,0.000000000000e+00,YES,54099968
+Прогресс: 229/288; MPI; row-access; n=128; workers=4; repeat=1
+$ ./omp_matmul 128 4 row-access
+RESULT,row-access,4,128,0.000419000,471684.832817336136941,0.000000000000e+00,YES,2244608
+Прогресс: 230/288; OpenMP; row-access; n=128; workers=4; repeat=1
+$ mpirun -np 4 ./mpi_matmul 128 row-access
+RESULT,row-access,4,128,0.000319000,471684.832817337475717,0.000000000000e+00,YES,54132736
+Прогресс: 231/288; MPI; row-access; n=128; workers=4; repeat=2
+$ ./omp_matmul 128 4 row-access
+RESULT,row-access,4,128,0.000421000,471684.832817336136941,0.000000000000e+00,YES,2244608
+Прогресс: 232/288; OpenMP; row-access; n=128; workers=4; repeat=2
+$ mpirun -np 4 ./mpi_matmul 128 row-access
+RESULT,row-access,4,128,0.000331000,471684.832817337475717,0.000000000000e+00,YES,54214656
+Прогресс: 233/288; MPI; row-access; n=128; workers=4; repeat=3
+$ ./omp_matmul 128 4 row-access
+RESULT,row-access,4,128,0.000430000,471684.832817336136941,0.000000000000e+00,YES,2244608
+Прогресс: 234/288; OpenMP; row-access; n=128; workers=4; repeat=3
+$ mpirun -np 8 ./mpi_matmul 128 row-access
+RESULT,row-access,8,128,0.000159000,471684.832817337475717,0.000000000000e+00,YES,108544000
+Прогресс: 235/288; MPI; row-access; n=128; workers=8; repeat=1
+$ ./omp_matmul 128 8 row-access
+RESULT,row-access,8,128,0.000335000,471684.832817336136941,0.000000000000e+00,YES,2310144
+Прогресс: 236/288; OpenMP; row-access; n=128; workers=8; repeat=1
+$ mpirun -np 8 ./mpi_matmul 128 row-access
+RESULT,row-access,8,128,0.000159000,471684.832817337475717,0.000000000000e+00,YES,108511232
+Прогресс: 237/288; MPI; row-access; n=128; workers=8; repeat=2
+$ ./omp_matmul 128 8 row-access
+RESULT,row-access,8,128,0.000354000,471684.832817336136941,0.000000000000e+00,YES,2310144
+Прогресс: 238/288; OpenMP; row-access; n=128; workers=8; repeat=2
+$ mpirun -np 8 ./mpi_matmul 128 row-access
+RESULT,row-access,8,128,0.000159000,471684.832817337475717,0.000000000000e+00,YES,108756992
+Прогресс: 239/288; MPI; row-access; n=128; workers=8; repeat=3
+$ ./omp_matmul 128 8 row-access
+RESULT,row-access,8,128,0.000378000,471684.832817336136941,0.000000000000e+00,YES,2310144
+Прогресс: 240/288; OpenMP; row-access; n=128; workers=8; repeat=3
+$ mpirun -np 1 ./mpi_matmul 256 row-access
+RESULT,row-access,1,256,0.010669000,3756133.006191970314831,0.000000000000e+00,YES,14712832
+Прогресс: 241/288; MPI; row-access; n=256; workers=1; repeat=1
+$ ./omp_matmul 256 1 row-access
+RESULT,row-access,1,256,0.013590000,3756133.006191970314831,0.000000000000e+00,YES,3768320
+Прогресс: 242/288; OpenMP; row-access; n=256; workers=1; repeat=1
+$ mpirun -np 1 ./mpi_matmul 256 row-access
+RESULT,row-access,1,256,0.010645000,3756133.006191970314831,0.000000000000e+00,YES,14647296
+Прогресс: 243/288; MPI; row-access; n=256; workers=1; repeat=2
+$ ./omp_matmul 256 1 row-access
+RESULT,row-access,1,256,0.013610000,3756133.006191970314831,0.000000000000e+00,YES,3768320
+Прогресс: 244/288; OpenMP; row-access; n=256; workers=1; repeat=2
+$ mpirun -np 1 ./mpi_matmul 256 row-access
+RESULT,row-access,1,256,0.010658000,3756133.006191970314831,0.000000000000e+00,YES,14663680
+Прогресс: 245/288; MPI; row-access; n=256; workers=1; repeat=3
+$ ./omp_matmul 256 1 row-access
+RESULT,row-access,1,256,0.013570000,3756133.006191970314831,0.000000000000e+00,YES,3768320
+Прогресс: 246/288; OpenMP; row-access; n=256; workers=1; repeat=3
+$ mpirun -np 2 ./mpi_matmul 256 row-access
+RESULT,row-access,2,256,0.005334000,3756133.006191928870976,0.000000000000e+00,YES,28966912
+Прогресс: 247/288; MPI; row-access; n=256; workers=2; repeat=1
+$ ./omp_matmul 256 2 row-access
+RESULT,row-access,2,256,0.006844000,3756133.006191970314831,0.000000000000e+00,YES,3784704
+Прогресс: 248/288; OpenMP; row-access; n=256; workers=2; repeat=1
+$ mpirun -np 2 ./mpi_matmul 256 row-access
+RESULT,row-access,2,256,0.005339000,3756133.006191928870976,0.000000000000e+00,YES,29032448
+Прогресс: 249/288; MPI; row-access; n=256; workers=2; repeat=2
+$ ./omp_matmul 256 2 row-access
+RESULT,row-access,2,256,0.006892000,3756133.006191970314831,0.000000000000e+00,YES,3784704
+Прогресс: 250/288; OpenMP; row-access; n=256; workers=2; repeat=2
+$ mpirun -np 2 ./mpi_matmul 256 row-access
+RESULT,row-access,2,256,0.005324000,3756133.006191928870976,0.000000000000e+00,YES,28934144
+Прогресс: 251/288; MPI; row-access; n=256; workers=2; repeat=3
+$ ./omp_matmul 256 2 row-access
+RESULT,row-access,2,256,0.006835000,3756133.006191970314831,0.000000000000e+00,YES,3784704
+Прогресс: 252/288; OpenMP; row-access; n=256; workers=2; repeat=3
+$ mpirun -np 4 ./mpi_matmul 256 row-access
+RESULT,row-access,4,256,0.002667000,3756133.006191963329911,0.000000000000e+00,YES,57835520
+Прогресс: 253/288; MPI; row-access; n=256; workers=4; repeat=1
+$ ./omp_matmul 256 4 row-access
+RESULT,row-access,4,256,0.003454000,3756133.006191970314831,0.000000000000e+00,YES,3817472
+Прогресс: 254/288; OpenMP; row-access; n=256; workers=4; repeat=1
+$ mpirun -np 4 ./mpi_matmul 256 row-access
+RESULT,row-access,4,256,0.002697000,3756133.006191963329911,0.000000000000e+00,YES,58032128
+Прогресс: 255/288; MPI; row-access; n=256; workers=4; repeat=2
+$ ./omp_matmul 256 4 row-access
+RESULT,row-access,4,256,0.003457000,3756133.006191970314831,0.000000000000e+00,YES,3817472
+Прогресс: 256/288; OpenMP; row-access; n=256; workers=4; repeat=2
+$ mpirun -np 4 ./mpi_matmul 256 row-access
+RESULT,row-access,4,256,0.002660000,3756133.006191963329911,0.000000000000e+00,YES,58048512
+Прогресс: 257/288; MPI; row-access; n=256; workers=4; repeat=3
+$ ./omp_matmul 256 4 row-access
+RESULT,row-access,4,256,0.003465000,3756133.006191970314831,0.000000000000e+00,YES,3817472
+Прогресс: 258/288; OpenMP; row-access; n=256; workers=4; repeat=3
+$ mpirun -np 8 ./mpi_matmul 256 row-access
+RESULT,row-access,8,256,0.001350000,3756133.006191947963089,0.000000000000e+00,YES,115851264
+Прогресс: 259/288; MPI; row-access; n=256; workers=8; repeat=1
+$ ./omp_matmul 256 8 row-access
+RESULT,row-access,8,256,0.001879000,3756133.006191970314831,0.000000000000e+00,YES,3883008
+Прогресс: 260/288; OpenMP; row-access; n=256; workers=8; repeat=1
+$ mpirun -np 8 ./mpi_matmul 256 row-access
+RESULT,row-access,8,256,0.001372000,3756133.006191947963089,0.000000000000e+00,YES,115638272
+Прогресс: 261/288; MPI; row-access; n=256; workers=8; repeat=2
+$ ./omp_matmul 256 8 row-access
+RESULT,row-access,8,256,0.001847000,3756133.006191970314831,0.000000000000e+00,YES,3883008
+Прогресс: 262/288; OpenMP; row-access; n=256; workers=8; repeat=2
+$ mpirun -np 8 ./mpi_matmul 256 row-access
+RESULT,row-access,8,256,0.001371000,3756133.006191947963089,0.000000000000e+00,YES,115654656
+Прогресс: 263/288; MPI; row-access; n=256; workers=8; repeat=3
+$ ./omp_matmul 256 8 row-access
+RESULT,row-access,8,256,0.001838000,3756133.006191970314831,0.000000000000e+00,YES,3883008
+Прогресс: 264/288; OpenMP; row-access; n=256; workers=8; repeat=3
+$ mpirun -np 1 ./mpi_matmul 384 row-access
+RESULT,row-access,1,384,0.044874000,12659210.653250796720386,0.000000000000e+00,YES,17170432
+Прогресс: 265/288; MPI; row-access; n=384; workers=1; repeat=1
+$ ./omp_matmul 384 1 row-access
+RESULT,row-access,1,384,0.051969000,12659210.653250796720386,0.000000000000e+00,YES,6406144
+Прогресс: 266/288; OpenMP; row-access; n=384; workers=1; repeat=1
+$ mpirun -np 1 ./mpi_matmul 384 row-access
+RESULT,row-access,1,384,0.044898000,12659210.653250796720386,0.000000000000e+00,YES,17252352
+Прогресс: 267/288; MPI; row-access; n=384; workers=1; repeat=2
+$ ./omp_matmul 384 1 row-access
+RESULT,row-access,1,384,0.051834000,12659210.653250796720386,0.000000000000e+00,YES,6406144
+Прогресс: 268/288; OpenMP; row-access; n=384; workers=1; repeat=2
+$ mpirun -np 1 ./mpi_matmul 384 row-access
+RESULT,row-access,1,384,0.044800000,12659210.653250796720386,0.000000000000e+00,YES,17154048
+Прогресс: 269/288; MPI; row-access; n=384; workers=1; repeat=3
+$ ./omp_matmul 384 1 row-access
+RESULT,row-access,1,384,0.051890000,12659210.653250796720386,0.000000000000e+00,YES,6406144
+Прогресс: 270/288; OpenMP; row-access; n=384; workers=1; repeat=3
+$ mpirun -np 2 ./mpi_matmul 384 row-access
+RESULT,row-access,2,384,0.022439000,12659210.653250662609935,0.000000000000e+00,YES,33046528
+Прогресс: 271/288; MPI; row-access; n=384; workers=2; repeat=1
+$ ./omp_matmul 384 2 row-access
+RESULT,row-access,2,384,0.025937000,12659210.653250796720386,0.000000000000e+00,YES,6422528
+Прогресс: 272/288; OpenMP; row-access; n=384; workers=2; repeat=1
+$ mpirun -np 2 ./mpi_matmul 384 row-access
+RESULT,row-access,2,384,0.022392000,12659210.653250662609935,0.000000000000e+00,YES,33062912
+Прогресс: 273/288; MPI; row-access; n=384; workers=2; repeat=2
+$ ./omp_matmul 384 2 row-access
+RESULT,row-access,2,384,0.025935000,12659210.653250796720386,0.000000000000e+00,YES,6422528
+Прогресс: 274/288; OpenMP; row-access; n=384; workers=2; repeat=2
+$ mpirun -np 2 ./mpi_matmul 384 row-access
+RESULT,row-access,2,384,0.022486000,12659210.653250662609935,0.000000000000e+00,YES,33013760
+Прогресс: 275/288; MPI; row-access; n=384; workers=2; repeat=3
+$ ./omp_matmul 384 2 row-access
+RESULT,row-access,2,384,0.025956000,12659210.653250796720386,0.000000000000e+00,YES,6422528
+Прогресс: 276/288; OpenMP; row-access; n=384; workers=2; repeat=3
+$ mpirun -np 4 ./mpi_matmul 384 row-access
+RESULT,row-access,4,384,0.011227000,12659210.653250839561224,0.000000000000e+00,YES,64667648
+Прогресс: 277/288; MPI; row-access; n=384; workers=4; repeat=1
+$ ./omp_matmul 384 4 row-access
+RESULT,row-access,4,384,0.013137000,12659210.653250796720386,0.000000000000e+00,YES,6455296
+Прогресс: 278/288; OpenMP; row-access; n=384; workers=4; repeat=1
+$ mpirun -np 4 ./mpi_matmul 384 row-access
+RESULT,row-access,4,384,0.011202000,12659210.653250839561224,0.000000000000e+00,YES,64618496
+Прогресс: 279/288; MPI; row-access; n=384; workers=4; repeat=2
+$ ./omp_matmul 384 4 row-access
+RESULT,row-access,4,384,0.013033000,12659210.653250796720386,0.000000000000e+00,YES,6455296
+Прогресс: 280/288; OpenMP; row-access; n=384; workers=4; repeat=2
+$ mpirun -np 4 ./mpi_matmul 384 row-access
+RESULT,row-access,4,384,0.011381000,12659210.653250839561224,0.000000000000e+00,YES,64667648
+Прогресс: 281/288; MPI; row-access; n=384; workers=4; repeat=3
+$ ./omp_matmul 384 4 row-access
+RESULT,row-access,4,384,0.013034000,12659210.653250796720386,0.000000000000e+00,YES,6455296
+Прогресс: 282/288; OpenMP; row-access; n=384; workers=4; repeat=3
+$ mpirun -np 8 ./mpi_matmul 384 row-access
+RESULT,row-access,8,384,0.005699000,12659210.653250817209482,0.000000000000e+00,YES,127877120
+Прогресс: 283/288; MPI; row-access; n=384; workers=8; repeat=1
+$ ./omp_matmul 384 8 row-access
+RESULT,row-access,8,384,0.006617000,12659210.653250796720386,0.000000000000e+00,YES,6520832
+Прогресс: 284/288; OpenMP; row-access; n=384; workers=8; repeat=1
+$ mpirun -np 8 ./mpi_matmul 384 row-access
+RESULT,row-access,8,384,0.005631000,12659210.653250817209482,0.000000000000e+00,YES,127778816
+Прогресс: 285/288; MPI; row-access; n=384; workers=8; repeat=2
+$ ./omp_matmul 384 8 row-access
+RESULT,row-access,8,384,0.006617000,12659210.653250796720386,0.000000000000e+00,YES,6520832
+Прогресс: 286/288; OpenMP; row-access; n=384; workers=8; repeat=2
+$ mpirun -np 8 ./mpi_matmul 384 row-access
+RESULT,row-access,8,384,0.005645000,12659210.653250817209482,0.000000000000e+00,YES,127680512
+Прогресс: 287/288; MPI; row-access; n=384; workers=8; repeat=3
+$ ./omp_matmul 384 8 row-access
+RESULT,row-access,8,384,0.006627000,12659210.653250796720386,0.000000000000e+00,YES,6520832
+Прогресс: 288/288; OpenMP; row-access; n=384; workers=8; repeat=3
+Файл сохранён: results_raw.csv
+Файл сохранён: results.csv
+Все измерения завершены успешно.
+Успешных запусков: 288/288
+Построение графиков...
+$ /Library/Frameworks/Python.framework/Versions/3.14/bin/python3 plot.py results.csv
+Графики сохранены:
+graph.png
+speedup.png
+memory.png
+ОШИБКА: Не удалось разобрать строку RESULT
